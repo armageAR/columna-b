@@ -1,0 +1,29 @@
+{
+  "expectedVersion": "7bd00c66d3389e02cea33390",
+  "requiresSource": "manual-quiroga-548",
+  "newCollections": [],
+  "added": [
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "tres-pequenas-luces",
+        "question": "¿Cuáles son las Tres Pequeñas Luces del Taller?",
+        "answer": "El Venerable Maestro, el Primer Vigilante y el Segundo Vigilante.",
+        "comment": "El Venerable Maestro dirige los trabajos del Taller, mientras que los Vigilantes colaboran en su gobierno. El Primer Vigilante tiene a su cargo la instrucción de los Compañeros y el Segundo Vigilante la de los Aprendices. Sus joyas son, respectivamente, la Escuadra, el Nivel y la Plomada. Terrones y León estudian las tres dignidades como un triángulo simbólico vinculado al raciocinio, el pensamiento y la educación moral.",
+        "references": [
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 81,
+            "pageEnd": 87
+          },
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 11"
+          }
+        ]
+      }
+    }
+  ],
+  "updates": [],
+  "total": 95
+}
