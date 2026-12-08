@@ -1,0 +1,583 @@
+{
+  "source": {
+    "id": "terrones-leon-33",
+    "title": "Los 33 temas del Aprendiz Masón — Edición de estudio v2",
+    "author": "Adolfo Terrones Benítez y Alfonso León García",
+    "type": "web",
+    "url": "https://docs.google.com/document/d/1B8rqkVKcX4HMiacZuRqsxYGRlasj4U7cUJiztiqRhfw/edit"
+  },
+  "requiresSource": "vademecum-2015",
+  "newCollections": [
+    {
+      "id": "columna-b",
+      "title": "Columna B",
+      "description": "Simbolismo y enseñanzas de la columna del Aprendiz.",
+      "questions": []
+    },
+    {
+      "id": "etica-masonica",
+      "title": "Ética masónica",
+      "description": "Deberes, virtudes, vicios y conducta social.",
+      "questions": []
+    }
+  ],
+  "added": [
+    {
+      "collectionId": "quiroga-iniciacion",
+      "card": {
+        "id": "terrones-02-01",
+        "question": "¿Qué tres ámbitos de deberes plantea el Triangular?",
+        "answer": "Los deberes hacia la divinidad, hacia los semejantes y hacia uno mismo.",
+        "comment": "Tema 2. Los autores relacionan las preguntas con la conducta espiritual, social y personal. El manual de Quiroga presenta el interrogatorio como una ocasión para conocer sinceramente al candidato, no como una prueba con respuestas únicas.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 2"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 50,
+            "pageEnd": 52
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-iniciacion",
+      "card": {
+        "id": "terrones-02-02",
+        "question": "¿Qué significa el testamento masónico en el Triangular?",
+        "answer": "Expresar una voluntad ética y reflexionar sobre el legado de valores, educación y conocimientos que se deja a los demás, no disponer de bienes materiales.",
+        "comment": "Tema 2. La Cámara de Reflexión facilita el examen de la propia vida antes de iniciar el camino masónico.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 2"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 50,
+            "pageEnd": 51
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "terrones-03-03",
+        "question": "¿Qué representan simbólicamente las dimensiones del Templo?",
+        "answer": "En la interpretación de Terrones y León, abarcan el universo: su profundidad llega al centro de la Tierra y su altura se proyecta hacia el infinito.",
+        "comment": "Tema 3. Quiroga también presenta el templo como una representación del cosmos, no como una descripción de medidas físicas.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 3"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 135,
+            "pageEnd": 136
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "columna-b",
+      "card": {
+        "id": "terrones-04-04",
+        "question": "¿Qué simboliza la red que cubre las granadas y los lirios de la Columna B?",
+        "answer": "Los vínculos espirituales que unen a la humanidad y la fraternidad universal entre los masones.",
+        "comment": "Tema 4. Es una interpretación de los autores, no una descripción histórica verificada.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 4"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "columna-b",
+      "card": {
+        "id": "terrones-04-05",
+        "question": "¿Qué relación simbólica establecen los autores entre la Columna B y el trabajo del Aprendiz?",
+        "answer": "La piedra en bruto situada a su pie representa el trabajo inicial de formación y perfeccionamiento del Aprendiz.",
+        "comment": "Tema 4. Quiroga interpreta la piedra como el propio individuo, materia sobre la cual actúan sus herramientas.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 4"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 107,
+            "pageEnd": 109
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "terrones-05-06",
+        "question": "¿Qué relación atribuyen Terrones y León a las doce columnas y al zodíaco?",
+        "answer": "Las relacionan con los doce signos zodiacales, los meses del año y las enseñanzas vinculadas con astronomía y cosmografía.",
+        "comment": "Tema 5. Es una lectura simbólica propia de esta obra; no implica que todos los templos deban tener esa decoración.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 5"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "terrones-06-07",
+        "question": "¿Qué representa la espada flamígera en el Ara según Terrones y León?",
+        "answer": "La autoridad del Venerable Maestro, el poder, la ley y la seguridad.",
+        "comment": "Tema 6. La disposición de los objetos del Ara depende del ritual practicado.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 6"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-08-08",
+        "question": "¿Qué enseñanza moral transmite la Escuadra?",
+        "answer": "La rectitud de las acciones, la equidad y el uso de la razón como guía de la conducta.",
+        "comment": "Tema 8. Quiroga vincula las escuadras formadas por el signo con la rectitud de los actos dentro y fuera del Templo.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 8"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 124,
+            "pageEnd": 126
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-09-09",
+        "question": "¿Qué enseñanza moral transmite el Compás al delimitar un círculo?",
+        "answer": "Reconocer los límites de nuestros esfuerzos y armonizar los deberes con los derechos propios y ajenos.",
+        "comment": "Tema 9. El Compás invita a actuar con medida y moderación.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 9"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-iniciacion",
+      "card": {
+        "id": "terrones-10-10",
+        "question": "¿Qué significa la luz en el lenguaje simbólico masónico?",
+        "answer": "La ciencia, la verdad y la razón como medios para superar la ignorancia y orientar el aprendizaje.",
+        "comment": "Tema 10. No debe confundirse esta interpretación con el conjunto material de las Tres Grandes Luces.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 10"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "terrones-11-11",
+        "question": "¿Qué significa el triángulo formado por las tres dignidades según Terrones y León?",
+        "answer": "Representa principios asociados al raciocinio, al pensamiento y a la educación moral del ser humano.",
+        "comment": "Tema 11. Quiroga explica que el Venerable Maestro y ambos Vigilantes constituyen las tres pequeñas luces y colaboran en el gobierno de los trabajos.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 11"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 81,
+            "pageEnd": 87
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-12-12",
+        "question": "¿Qué instrumentos destaca Terrones y León como propios del trabajo en la primera Cámara?",
+        "answer": "El martillo, la regla de veinticuatro pulgadas y el mandil, además de mencionar otros instrumentos presentes en el Taller.",
+        "comment": "Tema 12. Quiroga distingue las tres herramientas del Aprendiz: mazo, cincel y regla plegable de 24 pulgadas; las asocia respectivamente con voluntad, inteligencia y método. Las clasificaciones no son idénticas.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 12"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 110,
+            "pageEnd": 113
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-13-13",
+        "question": "¿Qué simbolizan las figuras del mandil del Aprendiz?",
+        "answer": "El triángulo y el cuadrado expresan, en la lectura de Terrones y León, la relación de las facultades espirituales e intelectuales con la materia.",
+        "comment": "Tema 13. Quiroga relaciona el triángulo con lo espiritual y el cuadrado con lo material; la baveta levantada indica que ninguno de esos aspectos predomina en este grado.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 13"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 59,
+            "pageEnd": 60
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-iniciacion",
+      "card": {
+        "id": "terrones-14-14",
+        "question": "¿Qué carácter tiene el juramento masónico según Terrones y León?",
+        "answer": "Es un compromiso solemne y voluntario que obliga moralmente a quien lo contrae.",
+        "comment": "Tema 14. Los autores vinculan su cumplimiento con el carácter, la decisión y la discreción.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 14"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "terrones-15-15",
+        "question": "¿Qué expresa el saludo masónico además del reconocimiento?",
+        "answer": "Honor, respeto, fraternidad y, según la ocasión, júbilo.",
+        "comment": "Tema 15. Las modalidades concretas de los saludos dependen del grado y del ritual.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 15"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "columna-b",
+      "card": {
+        "id": "terrones-17-16",
+        "question": "¿Cómo interpretan filosóficamente la fuerza asociada a la Palabra Sagrada del Aprendiz?",
+        "answer": "Como el fundamento firme sobre el cual se sostiene la materia y, simbólicamente, la acción del individuo.",
+        "comment": "Tema 17. Quiroga señala que su traducción tradicional alude a la fuerza. No se presentan las hipótesis etimológicas del libro como hechos lingüísticos comprobados.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 17"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 124,
+            "pageEnd": 126
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-18-17",
+        "question": "¿Qué representa la rectitud en la marcha del Aprendiz?",
+        "answer": "La intención de no desviarse del camino de la verdad y de mantener una conducta acorde con sus principios.",
+        "comment": "Tema 18. Quiroga interpreta la marcha recta como voluntad de dirigirse hacia la sabiduría y superar los propios defectos.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 18"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 123
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-19-18",
+        "question": "¿Qué expresa la edad masónica además de identificar el grado?",
+        "answer": "El estado de adelanto del iniciado en su carrera filosófica y su progreso moral y material.",
+        "comment": "Tema 19. Quiroga la vincula con la niñez simbólica y la actitud de observar, escuchar y aprender.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 19"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 124,
+            "pageEnd": 126
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-21-19",
+        "question": "¿Cómo interpretan Terrones y León el verbo divino en su reflexión sobre la divinidad?",
+        "answer": "Como una enseñanza que invita a comprender y practicar la verdad, reconociendo al ser humano como parte de la naturaleza.",
+        "comment": "Tema 21. Es la formulación filosófica de estos autores, no una profesión de fe obligatoria.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 21"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-22-20",
+        "question": "¿Qué exige la tolerancia política según Terrones y León?",
+        "answer": "Sostener las propias ideas respetando las opiniones ajenas y evitando que el interés personal domine el juicio.",
+        "comment": "Tema 22. Quiroga distingue el librepensamiento del fanatismo político y religioso.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 22"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 23,
+            "pageEnd": 25
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-23-21",
+        "question": "¿Cómo relacionan los autores los deberes hacia uno mismo con los deberes sociales?",
+        "answer": "El perfeccionamiento y cuidado de uno mismo permiten actuar de forma útil y desinteresada en beneficio de los demás.",
+        "comment": "Tema 23. Quiroga plantea el desarrollo de las propias capacidades al servicio del bien común.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 23"
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 107,
+            "pageEnd": 109
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-25-22",
+        "question": "¿Qué significa el carácter universal del Masón en esta obra?",
+        "answer": "Que su labor social y cultural no debe quedar limitada por fronteras morales o espirituales, y debe orientarse al servicio humano.",
+        "comment": "Tema 25. Los autores presentan esta universalidad como un ideal de conducta.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 25"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-26-23",
+        "question": "¿Cómo define la obra el vicio en sentido masónico?",
+        "answer": "Como un hábito que deforma la conducta al someterla a pasiones y deseos desordenados, perjudicando las buenas costumbres.",
+        "comment": "Tema 26. El texto menciona especialmente el fanatismo y la superstición como obstáculos al conocimiento.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 26"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-27-24",
+        "question": "¿Qué relación establecen Terrones y León entre virtud y razón?",
+        "answer": "La virtud supone ejercitar la razón y llevar sus conclusiones a la práctica para perfeccionar la conducta humana.",
+        "comment": "Tema 27. No basta conocer un principio moral: es necesario convertirlo en acción.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 27"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "etica-masonica",
+      "card": {
+        "id": "terrones-28-25",
+        "question": "¿Qué finalidad tiene la moral social según la obra?",
+        "answer": "Mejorar las costumbres y promover la armonía, el bienestar y la felicidad de las personas que viven en sociedad.",
+        "comment": "Tema 28. Los autores distinguen la moral social de la moral familiar y privada.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 28"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-iniciacion",
+      "card": {
+        "id": "terrones-30-26",
+        "question": "¿Qué representa la prueba simbólica del fuego según Terrones y León?",
+        "answer": "La renovación del candidato y su preparación para recibir la luz de las enseñanzas masónicas.",
+        "comment": "Tema 30. Los relatos sobre pruebas antiguas de esta obra deben leerse como interpretaciones tradicionales, no como hechos históricos comprobados.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 30"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "terrones-31-27",
+        "question": "¿Cuál es el uso de los tres puntos en la escritura masónica?",
+        "answer": "Indicar abreviaturas en trabajos y documentos masónicos, facilitando una escritura convencional.",
+        "comment": "Tema 31. Los autores distinguen esta función ritual de las interpretaciones simbólicas atribuidas a los tres puntos.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 31"
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "terrones-33-28",
+        "question": "¿Por qué Terrones y León relacionan el Salmo 133 con el primer grado?",
+        "answer": "Porque encuentran en sus tres párrafos enseñanzas sobre la unión fraterna, la protección mutua y una vida dedicada al bien.",
+        "comment": "Tema 33. La obra propone abrir la Biblia en ese salmo. Esta pauta corresponde al ritual que describe; la elección del Libro de la Ley y su apertura pueden variar.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 33"
+          }
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "quiroga-iniciacion-03",
+      "appendComment": "Terrones y León (tema 1) describen la Cámara como representación del centro de la Tierra y del tránsito de la ignorancia a una vida renovada.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 1"
+        }
+      ]
+    },
+    {
+      "id": "quiroga-portico-05",
+      "appendComment": "Terrones y León (tema 7) desarrollan la educación mediante emblemas, alegorías y símbolos y subrayan la responsabilidad de investigar y transmitir lo aprendido.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 7"
+        }
+      ]
+    },
+    {
+      "id": "quiroga-iniciacion-10",
+      "appendComment": "Terrones y León (tema 16) relacionan los viajes con etapas de la vida; el segundo representa la lucha entre verdad y engaño, conocimiento e ignorancia.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 16"
+        }
+      ]
+    },
+    {
+      "id": "vademecum-02",
+      "appendComment": "Terrones y León (tema 20) distinguen los toques de reconocimiento y los golpes a la puerta del Templo; destacan su carácter discreto.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 20"
+        }
+      ]
+    },
+    {
+      "id": "quiroga-portico-01",
+      "appendComment": "Terrones y León (tema 24) añaden que la formación masónica busca desarrollar una conducta social, educación e ideas independientes.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 24"
+        }
+      ]
+    },
+    {
+      "id": "quiroga-aprendiz-09",
+      "appendComment": "Terrones y León (tema 29) desarrollan correspondencias del tres en las artes y la religión, entre ellas las virtudes teologales: fe, esperanza y caridad.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 29"
+        }
+      ]
+    },
+    {
+      "id": "vademecum-18",
+      "appendComment": "Terrones y León (tema 32) afirman que las dignidades y maestros tienen el deber de guiar al Aprendiz en las materias de su grado.",
+      "appendReferences": [
+        {
+          "sourceId": "terrones-leon-33",
+          "section": "Tema 32"
+        }
+      ]
+    }
+  ],
+  "total": 94
+}
