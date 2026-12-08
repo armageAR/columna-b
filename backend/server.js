@@ -88,19 +88,15 @@ async function publishImport(file){
   const actual=await signedJson(key);if(JSON.stringify(actual)!==JSON.stringify(value))throw Error('Objeto no coincide: '+key);
  }
  const nextIndex={schemaVersion:1,version,sources:nextSources,collections:nextCollections};
- // Keep the compare-and-swap guard; try the alternate ETag representation only
- // after confirming the signed origin still holds the exact same index.
- let result=await s3('PUT',indexKey,nextIndex,etag);
- if(result.status===412){
-  const latest=await s3('GET',indexKey);
-  if(!latest.ok)throw Error('No se pudo verificar el índice tras 412');
-  const latestIndex=await latest.json();
-  if(latestIndex.version===version){console.log(file+': publicación concurrente confirmada: '+count+' preguntas');return;}
-  if(JSON.stringify(latestIndex)!==JSON.stringify(index)||latest.headers.get('etag')!==etag)throw Error('Conflicto real de publicación; índice cambió');
-  const alternate=etag.startsWith('"')?etag.slice(1,-1):'"'+etag+'"';
-  console.log('R2: reintento condicional con formato alternativo de ETag');
-  result=await s3('PUT',indexKey,nextIndex,alternate);
- }
+ // Only the development importer writes the index. Verify the origin immediately
+ // before switching the pointer; R2 has rejected both If-Match representations.
+ // This is a single-writer guard, not an atomic compare-and-swap.
+ const latest=await s3('GET',indexKey);
+ if(!latest.ok)throw Error('No se pudo verificar el índice antes de publicar');
+ const latestIndex=await latest.json();
+ if(latestIndex.version===version){console.log(file+': publicación ya confirmada: '+count+' preguntas');return;}
+ if(JSON.stringify(latestIndex)!==JSON.stringify(index))throw Error('Conflicto de publicación; índice cambió');
+ const result=await s3('PUT',indexKey,nextIndex);
  if(!result.ok)throw Error('Índice no actualizado: '+result.status+'; '+(await result.text()).slice(0,300));
  const readback=await signedJson(indexKey);if(readback.version!==version)throw Error('Versión publicada no coincide');
  console.log(file+': publicación confirmada: '+count+' preguntas; versión '+version);
