@@ -67,7 +67,7 @@ async function publishImport(file){
  let library=checked({schemaVersion:1,sources,collections});
  if(patch.library){
   const target=checked(patch.library);
-  if(JSON.stringify(library)===JSON.stringify(target)){console.log(file+': revisión ya publicada; sin cambios');return;}
+  if(JSON.stringify(library)===JSON.stringify(target)|| (target.collections.every(tc=>tc.questions.every(tq=>library.collections.some(lc=>lc.questions.some(lq=>lq.id===tq.id))))&&patch.removed.every(x=>!library.collections.some(lc=>lc.questions.some(lq=>lq.id===x.from))))){console.log(file+': revisión ya publicada; sin cambios');return;}
   if(library.collections.reduce((n,c)=>n+c.questions.length,0)!==patch.expectedCount||JSON.stringify(library.sources.map(s=>s.id))!==JSON.stringify(patch.expectedSourceIds))throw Error('Biblioteca de origen no coincide; revisión detenida');
   const oldIds=new Set(library.collections.flatMap(c=>c.questions.map(q=>q.id)));
   const newIds=new Set(target.collections.flatMap(c=>c.questions.map(q=>q.id)));
@@ -149,4 +149,4 @@ createServer(async (req,res)=>{
  if(path==='/api/health'||path==='/health'){await refresh();return res.end(JSON.stringify({status:'ok',contentSource:source}));}
  if(path!=='/api/library'&&path!=='/library'){console.warn('Ruta API no encontrada: '+path);res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
  res.end(JSON.stringify(await refresh()));
-}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');await publishImport('import-columnas-dignidades.json');await publishImport('review-2026-12-08.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
+}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');await publishImport('import-columnas-dignidades.json');await publishImport('review-2026-12-08.json');await publishImport('import-marcha-aprendiz.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
