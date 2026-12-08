@@ -1,1 +1,26 @@
-{"collections":[{"id":"demo","title":"Colección de demostración","description":"Ejemplos de funcionamiento, no material bibliográfico validado.","questions":[{"id":"demo-1","question":"¿Qué diferencia hay entre memorizar y comprender?","answer":"Memorizar permite recordar información; comprender permite explicarla y aplicarla.","comment":"Intentá explicar el concepto con tus propias palabras.","references":[]},{"id":"demo-2","question":"¿Para qué sirve consultar una fuente original?","answer":"Para contrastar la interpretación con el contenido de la fuente y conocer su contexto.","references":[]}]}],"sources":[]}
+{
+  "collections": [
+    {
+      "id": "demo",
+      "title": "Colección de demostración",
+      "description": "Ejemplos de funcionamiento, no material bibliográfico validado.",
+      "questions": [
+        {
+          "id": "demo-1",
+          "question": "¿Qué diferencia hay entre memorizar y comprender?",
+          "answer": "Memorizar permite recordar información; comprender permite explicarla y aplicarla.",
+          "comment": "Intentá explicar el concepto con tus propias palabras.",
+          "references": []
+        },
+        {
+          "id": "demo-2",
+          "question": "¿Para qué sirve consultar una fuente original?",
+          "answer": "Para contrastar la interpretación con el contenido de la fuente y conocer su contexto.",
+          "references": []
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "schemaVersion": 1
+}

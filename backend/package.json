@@ -1,1 +1,10 @@
-{"name":"columna-b-backend","private":true,"type":"module","scripts":{"start":"node server.js","test":"node --test"}}
+{
+  "name": "columna-b-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "validate": "node check-content.js"
+  }
+}
