@@ -54,7 +54,7 @@ async function seed(){
 async function getJson(key){
  if(typeof key!=='string'||!/^published\/(?:index\.json|versions\/[a-f0-9]{24}\/(?:sources\.json|collections\/[a-z0-9-]+\.json))$/.test(key))throw Error('Ruta de contenido inválida');
  const r=await fetch(base+'/'+key,{signal:AbortSignal.timeout(8000),cache:'no-store',redirect:'error'});
- if(!r.ok)throw Error('Contenido HTTP '+r.status);
+ if(!r.ok)throw Error('Contenido HTTP '+r.status+' en '+key+' (server='+ (r.headers.get('server')||'desconocido')+', cf-ray='+(r.headers.get('cf-ray')||'no')+')');
  return r.json();
 }
 async function refresh(){
@@ -69,7 +69,7 @@ async function refresh(){
    if(index.sources!==prefix+'sources.json'||index.collections.some(c=>!c||! /^[a-z0-9][a-z0-9-]*$/.test(c.id)||c.path!==prefix+'collections/'+c.id+'.json'))throw Error('Rutas de índice inválidas');
    const [sources,...collections]=await Promise.all([getJson(index.sources),...index.collections.map(c=>getJson(c.path))]);
    if(collections.some((c,i)=>c.id!==index.collections[i].id))throw Error('Colección incorrecta');
-   cached=checked({schemaVersion:1,sources,collections});source='r2';
+   cached=checked({schemaVersion:1,sources,collections});if(source!=='r2')console.log('R2 lectura confirmada: '+collections.reduce((n,c)=>n+c.questions.length,0)+' preguntas');source='r2';
   }catch(e){console.warn('R2 lectura: '+e.message+'; se conserva '+source);}
   finally{lastRefresh=Date.now();inFlight=undefined;}
   return cached;
@@ -80,7 +80,8 @@ createServer(async (req,res)=>{
  res.setHeader('Content-Type','application/json; charset=utf-8');
  res.setHeader('Cache-Control','no-store');
  if(req.method!=='GET'){res.writeHead(405,{Allow:'GET'});return res.end(JSON.stringify({error:'Método no permitido'}));}
- if(req.url==='/api/health')return res.end(JSON.stringify({status:'ok',contentSource:source}));
- if(req.url!=='/api/library'){res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
+ const path=new URL(req.url,'http://localhost').pathname.replace(/\/+$/,'');
+ if(path==='/api/health'||path==='/health'){await refresh();return res.end(JSON.stringify({status:'ok',contentSource:source}));}
+ if(path!=='/api/library'&&path!=='/library'){console.warn('Ruta API no encontrada: '+path);res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
  res.end(JSON.stringify(await refresh()));
 }).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();}catch(e){console.error('R2 migración: '+e.message);}await refresh();})()});
