@@ -52,9 +52,9 @@ async function seed(){
  if(!r.ok&&r.status!==412)throw Error('No se pudo publicar el índice');
  console.log('R2: publicación inicial completada ('+local.collections.reduce((n,c)=>n+c.questions.length,0)+' preguntas)');
 }
-async function publishVademecum(){
+async function publishImport(file){
  if(process.env.RAILWAY_ENVIRONMENT_NAME!=='development')return;
- const patch=JSON.parse(await readFile(new URL('./content/import-vademecum-2015.json',import.meta.url),'utf8'));
+ const patch=JSON.parse(await readFile(new URL('./content/'+file,import.meta.url),'utf8'));
  const current=await s3('GET',indexKey);
  if(!current.ok)throw Error('No se pudo leer índice R2');
  const etag=current.headers.get('etag');if(!etag)throw Error('Índice sin ETag');
@@ -65,8 +65,9 @@ async function publishVademecum(){
  const signedJson=async key=>{const r=await s3('GET',key);if(!r.ok)throw Error('R2 GET '+r.status+' '+key);return r.json();};
  const [sources,...collections]=await Promise.all([signedJson(index.sources),...index.collections.map(c=>signedJson(c.path))]);
  const library=checked({schemaVersion:1,sources,collections});
- if(library.sources.some(s=>s.id===patch.source.id)){console.log('Vademecum: importación ya publicada; sin cambios');return;}
- if(index.version!==patch.expectedVersion)throw Error('Versión de origen cambió: '+index.version+'; importación detenida');
+ if(library.sources.some(s=>s.id===patch.source.id)){console.log(file+': importación ya publicada; sin cambios');return;}
+ if(patch.expectedVersion&&index.version!==patch.expectedVersion)throw Error('Versión de origen cambió: '+index.version+'; importación detenida');
+ if(patch.requiresSource&&!library.sources.some(s=>s.id===patch.requiresSource))throw Error('Importación previa requerida: '+patch.requiresSource);
  library.sources.push(patch.source);
  for(const collection of patch.newCollections){if(library.collections.some(c=>c.id===collection.id))throw Error('Categoría duplicada');library.collections.push(collection);}
  const questions=new Map(library.collections.flatMap(c=>c.questions.map(q=>[q.id,q])));
@@ -75,9 +76,9 @@ async function publishVademecum(){
   const collection=library.collections.find(c=>c.id===collectionId);if(!collection)throw Error('Categoría inexistente');
   collection.questions.push(card);questions.set(card.id,card);
  }
- for(const update of patch.updates){const q=questions.get(update.id);if(!q)throw Error('Pregunta a actualizar inexistente');Object.assign(q,update);}
+ for(const update of patch.updates){const q=questions.get(update.id);if(!q)throw Error('Pregunta a actualizar inexistente');const {appendComment,appendReferences,...replacement}=update;Object.assign(q,replacement);if(appendComment)q.comment=[q.comment,appendComment].filter(Boolean).join('\n\n');if(appendReferences)q.references.push(...appendReferences);}
  checked(library);
- const count=library.collections.reduce((n,c)=>n+c.questions.length,0);if(count!==66)throw Error('Total inesperado: '+count);
+ const count=library.collections.reduce((n,c)=>n+c.questions.length,0);if(count!==(patch.total||66))throw Error('Total inesperado: '+count);
  const version=sha(JSON.stringify(library)).slice(0,24);
  const nextPrefix='published/versions/'+version+'/';
  const nextSources=nextPrefix+'sources.json';
@@ -89,7 +90,7 @@ async function publishVademecum(){
  const result=await s3('PUT',indexKey,{schemaVersion:1,version,sources:nextSources,collections:nextCollections},etag);
  if(!result.ok)throw Error('Índice no actualizado: '+result.status);
  const readback=await signedJson(indexKey);if(readback.version!==version)throw Error('Versión publicada no coincide');
- console.log('Vademecum: publicación confirmada: '+count+' preguntas; versión '+version);
+ console.log(file+': publicación confirmada: '+count+' preguntas; versión '+version);
 }
 
 async function getJson(key){
@@ -125,4 +126,4 @@ createServer(async (req,res)=>{
  if(path==='/api/health'||path==='/health'){await refresh();return res.end(JSON.stringify({status:'ok',contentSource:source}));}
  if(path!=='/api/library'&&path!=='/library'){console.warn('Ruta API no encontrada: '+path);res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
  res.end(JSON.stringify(await refresh()));
-}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishVademecum();}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
+}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
