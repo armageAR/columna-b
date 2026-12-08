@@ -1,0 +1,1464 @@
+{
+  "expectedCount": 98,
+  "expectedSourceIds": [
+    "manual-quiroga-548",
+    "vademecum-2015",
+    "terrones-leon-33",
+    "cambridgeshire-mason-31"
+  ],
+  "library": {
+    "collections": [
+      {
+        "id": "quiroga-portico",
+        "title": "En el pórtico",
+        "description": "Fundamentos, historia y pensamiento masónico.",
+        "questions": [
+          {
+            "id": "quiroga-portico-01",
+            "question": "¿Cuál es la finalidad de la Orden?",
+            "answer": "Promover el perfeccionamiento moral, intelectual y espiritual de sus integrantes y contribuir al mejoramiento de la sociedad.",
+            "comment": "La formación individual no es un fin aislado: desarrollar el juicio propio, la educación y las virtudes debe traducirse en una conducta social responsable.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 17,
+                "pageEnd": 18
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 24"
+              }
+            ]
+          },
+          {
+            "id": "quiroga-portico-02",
+            "question": "¿Por qué la Orden tiene carácter iniciático?",
+            "answer": "Porque el ingreso mediante una ceremonia de iniciación abre un proceso de transformación personal y aprendizaje simbólico.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 17,
+                "pageEnd": 18
+              }
+            ],
+            "comment": "La iniciación es el comienzo de un camino, no la adquisición inmediata de sabiduría."
+          },
+          {
+            "id": "quiroga-portico-03",
+            "question": "¿Qué significa el carácter progresista de la Orden?",
+            "answer": "Que confía en la posibilidad de construir un futuro mejor mediante el esfuerzo y el amor.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 17,
+                "pageEnd": 18
+              }
+            ]
+          },
+          {
+            "id": "quiroga-portico-04",
+            "question": "¿Qué significan el carácter filantrópico y la vocación universal de la Orden?",
+            "answer": "El amor a la humanidad orienta el trabajo hacia el bien común, sin limitarlo a los miembros del Taller ni a fronteras nacionales, morales o espirituales.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 17,
+                "pageEnd": 18
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 25"
+              }
+            ],
+            "comment": "La filantropía no se reduce a donaciones: también se expresa mediante la educación, la cooperación y el servicio a los demás."
+          },
+          {
+            "id": "quiroga-portico-05",
+            "question": "¿Qué función cumplen los símbolos y las alegorías en la formación del Aprendiz?",
+            "answer": "Son instrumentos de reflexión que permiten explorar ideas, conocerse y elaborar interpretaciones propias.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 17,
+                "pageEnd": 18
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 7"
+              }
+            ],
+            "comment": "El aprendizaje exige investigar, comparar, reflexionar y aplicar lo aprendido; no consiste en memorizar interpretaciones únicas."
+          },
+          {
+            "id": "quiroga-portico-06",
+            "question": "¿En qué se diferencian la masonería operativa y la especulativa?",
+            "answer": "La primera se ocupa de la construcción material; la segunda emplea su simbolismo para la formación filosófica y práctica.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 19,
+                "pageEnd": 22
+              }
+            ]
+          },
+          {
+            "id": "quiroga-portico-07",
+            "question": "¿Por qué resulta difícil documentar los orígenes de las logias operativas?",
+            "answer": "Porque buena parte de su tradición se transmitía oralmente y de manera reservada.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 19,
+                "pageEnd": 22
+              }
+            ]
+          },
+          {
+            "id": "quiroga-portico-08",
+            "question": "¿En qué se funda el librepensamiento?",
+            "answer": "En el examen racional de las ideas, en lugar de aceptarlas únicamente por autoridad o tradición.",
+            "comment": "Una aplicación concreta es revisar las propias convicciones con el mismo criterio que las ajenas.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 23,
+                "pageEnd": 25
+              }
+            ]
+          },
+          {
+            "id": "quiroga-portico-09",
+            "question": "¿Por qué el laicismo no equivale al ateísmo?",
+            "answer": "Porque el laicismo busca evitar la imposición pública de creencias, sin negar la libertad religiosa individual.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 23,
+                "pageEnd": 25
+              }
+            ]
+          },
+          {
+            "id": "quiroga-portico-10",
+            "question": "¿Qué representan los landmarks o linderos?",
+            "answer": "Principios constitutivos destinados a establecer los límites fundamentales de la masonería.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 33,
+                "pageEnd": 34
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quiroga-iniciacion",
+        "title": "La iniciación",
+        "description": "Sentido ético y simbólico de la ceremonia de ingreso.",
+        "questions": [
+          {
+            "id": "quiroga-iniciacion-01",
+            "question": "¿Qué simboliza el despojo de los metales antes de la iniciación?",
+            "answer": "Abandonar la vanidad y reconocer la igualdad entre los hermanos.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 49
+              }
+            ]
+          },
+          {
+            "id": "quiroga-iniciacion-02",
+            "question": "¿Puede el candidato desistir de la iniciación?",
+            "answer": "Sí. Su participación debe ser voluntaria y puede manifestar que no desea continuar.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 49
+              }
+            ]
+          },
+          {
+            "id": "quiroga-iniciacion-03",
+            "question": "¿Cuál es el propósito de la Cámara de Reflexión y qué simboliza la prueba de la tierra?",
+            "answer": "Propiciar la introspección y el examen de las propias motivaciones. La tierra y el recinto oscuro evocan el retorno al origen, la muerte simbólica y el comienzo de una vida renovada.",
+            "comment": "La soledad y los objetos del recinto invitan a reflexionar sobre la existencia y el cambio interior; su finalidad no es intimidar.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 50,
+                "pageEnd": 51
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 1"
+              }
+            ]
+          },
+          {
+            "id": "quiroga-iniciacion-04",
+            "question": "¿Qué simbolizan los objetos relacionados con la muerte y el tiempo en la Cámara de Reflexión?",
+            "answer": "La condición mortal del ser humano, la brevedad de la vida y la necesidad de utilizar conscientemente el tiempo.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 50,
+                "pageEnd": 51
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 1"
+              }
+            ],
+            "comment": "El cráneo y el reloj de arena son ejemplos de recordatorios de la finitud."
+          },
+          {
+            "id": "quiroga-iniciacion-05",
+            "question": "¿Qué enseñanza transmite la inscripción VITRIOL?",
+            "answer": "Buscar en el propio interior, reconocer errores y rectificar para alcanzar mayor sabiduría.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 50,
+                "pageEnd": 51
+              }
+            ]
+          },
+          {
+            "id": "quiroga-iniciacion-07",
+            "question": "¿Qué simboliza la vela de la Cámara de Reflexión?",
+            "answer": "La esperanza de superar la oscuridad mediante el camino de transformación.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 50,
+                "pageEnd": 51
+              }
+            ]
+          },
+          {
+            "id": "quiroga-iniciacion-08",
+            "question": "¿Cuál es la finalidad del interrogatorio de iniciación?",
+            "answer": "Conocer sinceramente las convicciones y la disposición moral del candidato, su relación con la Libertad, la Igualdad y la Fraternidad y su independencia frente al dogmatismo y al fanatismo.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 52
+              }
+            ],
+            "comment": "No es un examen académico con respuestas correctas o incorrectas. Se busca conocer a la persona y respetar su decisión libre de continuar."
+          },
+          {
+            "id": "quiroga-iniciacion-10",
+            "question": "¿Qué representan los tres viajes simbólicos de la iniciación?",
+            "answer": "Representan etapas del camino de transformación personal: el enfrentamiento con las pasiones y los obstáculos, la lucha entre el conocimiento y la ignorancia, y la renovación que prepara al candidato para recibir la luz.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 53,
+                "pageEnd": 54
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 16"
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 30"
+              }
+            ],
+            "comment": "Los viajes permiten reflexionar sobre el esfuerzo, la educación y la voluntad. La prueba final del fuego evoca la renovación simbólica; sus modalidades dependen del ritual."
+          },
+          {
+            "id": "terrones-02-01",
+            "question": "¿Cuáles son los tres ámbitos de deberes que plantea el Triangular?",
+            "answer": "Los deberes hacia la divinidad, hacia los semejantes y hacia uno mismo.",
+            "comment": "Estas preguntas proponen examinar las convicciones espirituales, la conducta social y la responsabilidad personal. No exigen una respuesta prefabricada.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 2"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 50,
+                "pageEnd": 52
+              }
+            ]
+          },
+          {
+            "id": "terrones-02-02",
+            "question": "¿Qué significa el testamento de la Cámara de Reflexión?",
+            "answer": "Expresar una voluntad ética y reflexionar sobre el legado de valores, conocimientos y educación que se deja a los demás, más allá de los bienes materiales.",
+            "comment": "Invita a examinar la vida propia y las responsabilidades contraídas con los semejantes.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 2"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 50,
+                "pageEnd": 51
+              }
+            ]
+          },
+          {
+            "id": "terrones-10-10",
+            "question": "¿Qué simboliza la luz?",
+            "answer": "El conocimiento, la verdad y la razón que permiten superar la ignorancia.",
+            "comment": "La luz expresa un proceso de esclarecimiento y transformación, no la posesión definitiva de la verdad.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 10"
+              }
+            ]
+          },
+          {
+            "id": "terrones-14-14",
+            "question": "¿Qué significa el juramento de iniciación?",
+            "answer": "Es un compromiso solemne y voluntario que obliga moralmente a quien lo contrae.",
+            "comment": "Tema 14. Los autores vinculan su cumplimiento con el carácter, la decisión y la discreción.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 14"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quiroga-tenidas",
+        "title": "Las tenidas",
+        "description": "Ritual, palabra, símbolos y organización del trabajo.",
+        "questions": [
+          {
+            "id": "quiroga-tenidas-01",
+            "question": "¿Qué función cumple el ritual durante una tenida?",
+            "answer": "Ordena los trabajos colectivos, establece los momentos de participación y transmite enseñanzas mediante símbolos y alegorías.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 67
+              }
+            ],
+            "comment": "El respeto de un marco común permite escuchar opiniones, mantener la armonía y dar sentido a los actos de la ceremonia."
+          },
+          {
+            "id": "quiroga-tenidas-04",
+            "question": "¿Cómo solicita la palabra el Aprendiz?",
+            "answer": "Cuando el Segundo Vigilante ofrece la palabra a la Columna, el Aprendiz llama su atención en silencio golpeando la parte externa de la mano izquierda contra la palma derecha. Al recibirla, se pone de pie y al orden, mira al Venerable Maestro y realiza su aporte.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 68,
+                "pageEnd": 70
+              },
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 6
+              }
+            ],
+            "comment": "Pedir las herramientas significa solicitar la palabra para trabajar. Se comienza saludando al Venerable Maestro y a los hermanos y se concluye con «Es todo, Venerable Maestro». No se solicita la palabra una vez declarado el silencio en la Columna."
+          },
+          {
+            "id": "quiroga-tenidas-06",
+            "question": "¿En qué orden se concede la palabra a las Columnas y a Oriente?",
+            "answer": "Primero por la Columna Norte, luego por la Sur y finalmente por Oriente.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 68,
+                "pageEnd": 70
+              }
+            ]
+          },
+          {
+            "id": "quiroga-tenidas-08",
+            "question": "¿Cómo debe intervenir el Aprendiz después de la lectura de una plancha?",
+            "answer": "Puede aportar una reflexión clara, breve, pertinente y prudente cuando el Segundo Vigilante conceda la palabra. Debe dirigirse al Venerable Maestro y comentar el trabajo, no juzgar al autor ni discutir con otros hermanos.",
+            "comment": "Los aportes enriquecen la construcción colectiva. Si no hay nada que sumar, es preferible guardar silencio; si se desea desarrollar una postura diferente, se recomienda escribir otra plancha.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 68,
+                "pageEnd": 70
+              },
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 5,
+                "pageEnd": 6
+              }
+            ]
+          },
+          {
+            "id": "quiroga-tenidas-09",
+            "question": "¿Cuáles son las Tres Grandes Luces y qué representan?",
+            "answer": "El Libro de la Ley Sagrada, la Escuadra y el Compás. El primero invita a reflexionar sobre la ley moral; la Escuadra, a obrar con rectitud; y el Compás, a reconocer los límites y practicar la moderación.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 71,
+                "pageEnd": 72
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 6"
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 8"
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 9"
+              }
+            ],
+            "comment": "El Libro de la Ley no necesariamente es la Biblia: su elección depende de la tradición ritual y del Taller. En el rito descrito por Quiroga se ubican las tres luces sobre el Ara."
+          },
+          {
+            "id": "quiroga-tenidas-10",
+            "question": "¿Qué representan las columnas B y J del pórtico?",
+            "answer": "Las columnas del templo de Salomón y el umbral simbólico entre el ámbito profano y el espacio consagrado.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 73,
+                "pageEnd": 75
+              }
+            ]
+          },
+          {
+            "id": "vademecum-01",
+            "question": "¿Cómo debe proceder el Aprendiz si llega tarde a una tenida?",
+            "answer": "Debe decorarse, acercarse a la puerta del Templo y dar los tres golpes del grado. Si recibe un golpe como respuesta, espera en Pasos Perdidos; si recibe más de uno, se está trabajando en otro grado y debe retirarse.",
+            "comment": "La puntualidad permite participar plenamente y colaborar con la preparación del Templo.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 3
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 88,
+                "pageEnd": 91
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 130,
+                "pageEnd": 134
+              }
+            ]
+          },
+          {
+            "id": "vademecum-02",
+            "question": "¿En qué consiste el retejamiento y qué pueden solicitarle al Aprendiz?",
+            "answer": "Es el procedimiento para acreditar la pertenencia a la Orden y el grado. Pueden formularle preguntas sobre su edad, su condición y procedencia, y solicitarle la Palabra Sagrada y los toques del grado.",
+            "comment": "Debe realizarse con discreción. Es importante conocerlo para poder visitar otros talleres.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 3
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 92
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 20"
+              }
+            ]
+          },
+          {
+            "id": "vademecum-03",
+            "question": "¿Cómo ingresa el Aprendiz al Templo después del retejamiento?",
+            "answer": "Seguí las indicaciones del Guarda Templo Interno y del Venerable Maestro. Realizá la marcha del grado, saludá al Venerable Maestro y a los Vigilantes según corresponda y ocupá tu plaza en la Columna de Aprendices.",
+            "comment": "El Manual de Quiroga interpreta los saludos al finalizar la marcha como un saludo a los integrantes de las columnas por intermedio de sus autoridades. La disposición del acceso al Templo puede requerir adaptar el recorrido según las indicaciones rituales.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 3
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 123
+              }
+            ]
+          },
+          {
+            "id": "vademecum-04",
+            "question": "¿Cómo se realiza la cuadratura del Templo?",
+            "answer": "Se circula alrededor del damero con el signo descargado, sin golpear los tacos, iniciando la marcha y cada giro con el pie izquierdo. Se termina entre Columnas, al orden, esperando las indicaciones del Primer Vigilante.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 3
+              }
+            ]
+          },
+          {
+            "id": "vademecum-05",
+            "question": "¿Cómo debe responder el Aprendiz cuando lo convoca el Venerable Maestro?",
+            "answer": "Ponete de pie y al Orden de Aprendiz, cualquiera sea el momento de la tenida en que te convoque.",
+            "comment": "El signo recuerda la rectitud de la conducta y la seriedad del trabajo masónico, según la interpretación de Quiroga.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 4
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 124,
+                "pageEnd": 126
+              }
+            ]
+          },
+          {
+            "id": "vademecum-06",
+            "question": "¿Cómo debe sentarse el Aprendiz y dónde debe ubicarse en su Columna?",
+            "answer": "Debe mantener una postura elegante, formando ángulos rectos con manos y piernas, sin cruzar los brazos ni las piernas, sin extender estas últimas y mirando a quien tiene la palabra. Los Aprendices se ubican por antigüedad, desde Oriente hacia Occidente.",
+            "comment": "El más nuevo se sienta más lejos de Oriente, en alusión a la luz que aún debe adquirir. El día de la iniciación ocupa excepcionalmente la cabecera de la Columna Norte, evocando la piedra basal y el comienzo de la construcción.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 4
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 63
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 93,
+                "pageEnd": 95
+              }
+            ]
+          },
+          {
+            "id": "vademecum-13",
+            "question": "¿Qué asuntos corresponden al Bien General de la Orden y del Taller?",
+            "answer": "Asuntos de interés para la Orden o el Taller, previa concesión de la palabra por el Segundo Vigilante.",
+            "comment": "El Manual de Quiroga distingue este momento, destinado a novedades y cuestiones administrativas de la Logia o la Gran Logia, de los Trabajos en Familia, donde pueden compartirse asuntos personales.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 6
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 97
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 100
+              }
+            ]
+          },
+          {
+            "id": "vademecum-15",
+            "question": "¿En qué se diferencian la circulación con ceremonia y con ceremonia abreviada?",
+            "answer": "Con ceremonia se respeta la jerarquía de los oficiales y se comienza por el Venerable Maestro cuando corresponde. En la abreviada se sigue el recorrido ritual alrededor del Templo: Primer Vigilante, Aprendices, Secretario, Venerable Maestro, Orador, Experto, Tesorero, Segundo Vigilante, Maestros y Compañeros, y Guarda Templo.",
+            "comment": "Algunas logias denominan sin ceremonia a la circulación abreviada. Los Aprendices no circulan con ceremonia los Sacos de Proposiciones ni de Beneficencia.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 7
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 100,
+                "pageEnd": 101
+              }
+            ]
+          },
+          {
+            "id": "terrones-03-03",
+            "question": "¿Qué representan las dimensiones simbólicas del Templo?",
+            "answer": "La extensión del universo: su profundidad llega simbólicamente al centro de la Tierra y su altura a la bóveda celeste y al infinito.",
+            "comment": "No son medidas físicas; presentan al Templo como imagen del cosmos.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 3"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 135,
+                "pageEnd": 136
+              }
+            ]
+          },
+          {
+            "id": "terrones-05-06",
+            "question": "¿Qué simbolizan las doce columnas del Templo?",
+            "answer": "Se relacionan con los doce signos del zodíaco, los doce meses y el ciclo anual de las estaciones.",
+            "comment": "Esta interpretación vincula el espacio simbólico con el tiempo y la astronomía; la decoración puede variar entre templos.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 5"
+              }
+            ]
+          },
+          {
+            "id": "terrones-06-07",
+            "question": "¿Qué simboliza la espada flamígera?",
+            "answer": "La autoridad del Venerable Maestro, el poder, la ley y la seguridad.",
+            "comment": "Tema 6. La disposición de los objetos del Ara depende del ritual practicado.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 6"
+              }
+            ]
+          },
+          {
+            "id": "terrones-15-15",
+            "question": "¿Qué expresa el saludo ritual además del reconocimiento?",
+            "answer": "Honor, respeto, fraternidad y, según la ocasión, júbilo.",
+            "comment": "Tema 15. Las modalidades concretas de los saludos dependen del grado y del ritual.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 15"
+              }
+            ]
+          },
+          {
+            "id": "terrones-33-28",
+            "question": "¿Por qué se abre el Libro de la Ley en el Salmo 133 durante los trabajos de primer grado?",
+            "answer": "Porque el Salmo 133 expresa la fraternidad y la unión entre los seres humanos, valores centrales del trabajo del Aprendiz.",
+            "comment": "Sus tres párrafos evocan la unión fraterna, la protección mutua y una vida orientada al bien. Esta apertura corresponde al rito descrito en ambas fuentes; puede variar en otros rituales.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 33"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 71,
+                "pageEnd": 72
+              }
+            ]
+          },
+          {
+            "id": "tres-pequenas-luces",
+            "question": "¿Cuáles son las Tres Pequeñas Luces del Taller y qué simboliza cada una?",
+            "answer": "El Venerable Maestro, que representa la Sabiduría; el Primer Vigilante, que representa la Fuerza; y el Segundo Vigilante, que representa la Belleza.",
+            "comment": "El Venerable Maestro dirige los trabajos; los Vigilantes colaboran en su gobierno e instruyen a Compañeros y Aprendices respectivamente. Sus joyas son la Escuadra, el Nivel y la Plomada. Las tres dignidades forman también un triángulo simbólico asociado al raciocinio, el pensamiento y la educación moral.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 81,
+                "pageEnd": 87
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 11"
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 5"
+              }
+            ]
+          },
+          {
+            "id": "columna-venerable",
+            "question": "¿Qué columna representa al Venerable Maestro, cómo se describe y qué simboliza?",
+            "answer": "La columna jónica. Se caracteriza por su fuste estriado y su capitel adornado con volutas en espiral. Simboliza la Sabiduría.",
+            "comment": "Es necesaria para concebir la obra, orientar las decisiones y dirigir los trabajos. Esta correspondencia se refiere al pilar simbólico de la dignidad, no necesariamente a la columneta que se coloca en su sitial, cuya forma y uso dependen del ritual.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 5: Las doce columnas"
+              },
+              {
+                "sourceId": "cambridgeshire-mason-31",
+                "pageStart": 11
+              }
+            ]
+          },
+          {
+            "id": "columna-primer-vigilante",
+            "question": "¿Qué columna representa al Primer Vigilante, cómo se describe y qué simboliza?",
+            "answer": "La columna dórica. Se caracteriza por su aspecto robusto, su fuste estriado y su capitel sencillo, compuesto por el equino y el ábaco. Simboliza la Fuerza.",
+            "comment": "Representa el esfuerzo y la perseverancia necesarios para sostener y realizar la obra. Esta correspondencia se refiere al pilar simbólico de la dignidad, no necesariamente a la columneta que se coloca en su sitial, cuya forma y uso dependen del ritual.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 5: Las doce columnas"
+              },
+              {
+                "sourceId": "cambridgeshire-mason-31",
+                "pageStart": 11
+              }
+            ]
+          },
+          {
+            "id": "columna-segundo-vigilante",
+            "question": "¿Qué columna representa al Segundo Vigilante, cómo se describe y qué simboliza?",
+            "answer": "La columna corintia. Se caracteriza por su fuste estriado y su capitel ricamente ornamentado con hojas de acanto y otros motivos vegetales. Simboliza la Belleza.",
+            "comment": "Representa la armonía, la proporción y la perfección que deben acompañar la obra. Esta correspondencia se refiere al pilar simbólico de la dignidad, no necesariamente a la columneta que se coloca en su sitial, cuya forma y uso dependen del ritual.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 5: Las doce columnas"
+              },
+              {
+                "sourceId": "cambridgeshire-mason-31",
+                "pageStart": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quiroga-aprendiz",
+        "title": "El Aprendiz",
+        "description": "Trabajo interior, herramientas y simbolismo del primer grado.",
+        "questions": [
+          {
+            "id": "quiroga-aprendiz-01",
+            "question": "¿Qué representa la piedra en bruto y en qué consiste su desbaste?",
+            "answer": "La piedra en bruto representa al propio Aprendiz, con sus capacidades y aspectos por mejorar. Desbastarla significa conocerse, identificar imperfecciones y trabajar sobre ellas mediante la voluntad, la inteligencia y el método.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 107,
+                "pageEnd": 109
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 4"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 110,
+                "pageEnd": 113
+              }
+            ],
+            "comment": "El Aprendiz es al mismo tiempo obrero y materia prima. La piedra situada al pie de la Columna B recuerda el comienzo de esta tarea; el trabajo requiere observar, reflexionar, actuar, medir y rectificar."
+          },
+          {
+            "id": "quiroga-aprendiz-04",
+            "question": "¿Cuáles son las herramientas del Aprendiz y qué simboliza cada una?",
+            "answer": "El Mazo representa la voluntad; el Cincel, la inteligencia; y la Regla Plegable de 24 Pulgadas, el método y la administración del tiempo.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 107,
+                "pageEnd": 109
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 12"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 110,
+                "pageEnd": 113
+              }
+            ],
+            "comment": "El Mazo aporta fuerza, el Cincel la orienta y la Regla permite medir y evaluar. Sus 24 pulgadas evocan las horas del día. En otras clasificaciones se destaca el martillo, la regla y el mandil como instrumentos o elementos de trabajo; esto no reemplaza la tríada de herramientas descrita en el manual de Quiroga."
+          },
+          {
+            "id": "quiroga-aprendiz-06",
+            "question": "¿Qué actitud debe cultivar el Aprendiz frente al conocimiento?",
+            "answer": "Buscar activamente, escuchar con humildad, estudiar y reflexionar antes de formular juicios.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 107,
+                "pageEnd": 109
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 7"
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 32"
+              }
+            ],
+            "comment": "La instrucción no consiste en recibir pasivamente respuestas; requiere esfuerzo personal y disposición para aprender."
+          },
+          {
+            "id": "quiroga-aprendiz-07",
+            "question": "¿Cómo debe equilibrar el Aprendiz la firmeza de sus convicciones y la apertura a otras ideas?",
+            "answer": "La firmeza para sostenerlas y la humildad para reconocer que otras perspectivas pueden ser igualmente válidas.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 107,
+                "pageEnd": 109
+              }
+            ]
+          },
+          {
+            "id": "quiroga-aprendiz-08",
+            "question": "¿Cuál es la joya del grado de Aprendiz?",
+            "answer": "La plomada, instrumento utilizado para comprobar la verticalidad de una construcción.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 114,
+                "pageEnd": 116
+              }
+            ]
+          },
+          {
+            "id": "quiroga-aprendiz-09",
+            "question": "¿Qué número caracteriza al primer grado y dónde se manifiesta?",
+            "answer": "El número tres, presente en la edad simbólica, los pasos, los viajes, los toques y la batería del grado.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 121,
+                "pageEnd": 122
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 29"
+              }
+            ],
+            "comment": "También se relaciona con el triángulo y con diversas tríadas filosóficas y religiosas. Las correspondencias son simbólicas, no demostraciones científicas."
+          },
+          {
+            "id": "quiroga-aprendiz-10",
+            "question": "¿Qué función tiene el Cuadro del Aprendiz?",
+            "answer": "Reunir los símbolos del grado y favorecer su observación y reflexión.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 135,
+                "pageEnd": 136
+              }
+            ]
+          },
+          {
+            "id": "quiroga-aprendiz-11",
+            "question": "¿Qué simboliza el pavimento de mosaicos blancos y negros?",
+            "answer": "La coexistencia de los opuestos en la vida y la necesidad de cultivar el equilibrio.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 137
+              }
+            ]
+          },
+          {
+            "id": "quiroga-aprendiz-12",
+            "question": "¿Qué virtudes representan las cuatro borlas del Cuadro?",
+            "answer": "La templanza, la justicia, la fortaleza y la prudencia.",
+            "references": [
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 135,
+                "pageEnd": 136
+              }
+            ]
+          },
+          {
+            "id": "vademecum-07",
+            "question": "¿Sobre qué temas debe escribir sus planchas el Aprendiz?",
+            "answer": "Preferentemente sobre asuntos de su grado, como las herramientas, la iniciación o el Cuadro del Grado. Otros temas de interés para el Taller pueden acordarse con el Segundo Vigilante.",
+            "comment": "Quiroga propone estudiar primero el aspecto material del símbolo, después su significado y finalmente su aplicación personal. El objetivo del trabajo es que la reflexión transforme la propia vida.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 4
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 127,
+                "pageEnd": 129
+              }
+            ]
+          },
+          {
+            "id": "vademecum-08",
+            "question": "¿Qué debe revisar el Segundo Vigilante en una plancha del Aprendiz?",
+            "answer": "Debe revisar el formato y puede recomendar cambios cuando el contenido no corresponde al grado o requiere mayor profundidad.",
+            "comment": "El Manual de Quiroga destaca que los escritos del Aprendiz deben ser personales, claros y debidamente referenciados; no existe una extensión obligatoria.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 4
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 127,
+                "pageEnd": 129
+              }
+            ]
+          },
+          {
+            "id": "vademecum-09",
+            "question": "¿Cómo se presenta una plancha para su lectura en tenida?",
+            "answer": "Primero debe ser visado por el Segundo Vigilante. Luego se deposita en el Saco de las Proposiciones. El Venerable Maestro puede convocar al autor a la mesa del Orador para leerlo.",
+            "comment": "Quiroga explica que los trabajos que no llegan a leerse pueden quedar bajo mallete para una próxima tenida.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 5
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 99
+              }
+            ]
+          },
+          {
+            "id": "vademecum-10",
+            "question": "¿Cómo debe leer su plancha el Aprendiz durante una tenida?",
+            "answer": "En la mesa del Orador, de pie y al orden, se lee el encabezado y el título. Después se descarga el signo y se lee sentado. Al terminar, se vuelve a estar de pie y al orden, se anuncia el final y se siguen las indicaciones del Venerable Maestro. Tras los aportes, el Maestro de Ceremonias acompaña al Aprendiz a su columna.",
+            "comment": "El Vademécum indica que el autor no vuelve a tomar la palabra durante los comentarios. Quiroga señala que los aportes no son una discusión con el autor; describe además que en su taller se escuchan de pie y al orden. Para la postura concreta durante ese momento, seguí el Ritual y las indicaciones del Taller.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 5
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 127,
+                "pageEnd": 129
+              }
+            ]
+          },
+          {
+            "id": "vademecum-17",
+            "question": "¿Por qué es recomendable llevar el Manual del Grado a las tenidas?",
+            "answer": "Sí. Seguir el Ritual durante la tenida ayuda a aprenderlo y a prepararse para desempeñar un cargo accidental si se solicita.",
+            "comment": "Quiroga recomienda acompañar el ritual con atención consciente y conocer las funciones de los oficiales; no se trata solo de leer el texto mecánicamente.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 7
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 81,
+                "pageEnd": 87
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 88,
+                "pageEnd": 91
+              }
+            ]
+          },
+          {
+            "id": "terrones-08-08",
+            "question": "¿Qué simboliza la Escuadra?",
+            "answer": "La rectitud de las acciones, la equidad y el uso de la razón como guía de la conducta.",
+            "comment": "Tema 8. Quiroga vincula las escuadras formadas por el signo con la rectitud de los actos dentro y fuera del Templo.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 8"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 124,
+                "pageEnd": 126
+              }
+            ]
+          },
+          {
+            "id": "terrones-09-09",
+            "question": "¿Qué simboliza el Compás?",
+            "answer": "Reconocer los límites de nuestros esfuerzos y armonizar los deberes con los derechos propios y ajenos.",
+            "comment": "Tema 9. El Compás invita a actuar con medida y moderación.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 9"
+              }
+            ]
+          },
+          {
+            "id": "terrones-13-13",
+            "question": "¿Qué simbolizan el triángulo y el cuadrado del mandil del Aprendiz?",
+            "answer": "El triángulo se vincula con las facultades espirituales e intelectuales; el cuadrado, con la materia.",
+            "comment": "La baveta levantada recuerda que ninguno de esos aspectos debe considerarse definitivamente dominante en el grado de Aprendiz. Las interpretaciones simbólicas admiten reflexión personal.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 13"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 59,
+                "pageEnd": 60
+              }
+            ]
+          },
+          {
+            "id": "terrones-18-17",
+            "question": "¿Qué simboliza la marcha recta del Aprendiz?",
+            "answer": "La intención de no desviarse del camino de la verdad y de mantener una conducta acorde con sus principios.",
+            "comment": "Tema 18. Quiroga interpreta la marcha recta como voluntad de dirigirse hacia la sabiduría y superar los propios defectos.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 18"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 123
+              }
+            ]
+          },
+          {
+            "id": "terrones-19-18",
+            "question": "¿Qué significa la edad simbólica del Aprendiz?",
+            "answer": "Tres años. Representa el comienzo de la formación y el grado de adelanto en el camino iniciático, no la edad biológica.",
+            "comment": "La niñez simbólica invita a observar, escuchar y aprender con humildad.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 19"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 124,
+                "pageEnd": 126
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 121,
+                "pageEnd": 126
+              }
+            ]
+          },
+          {
+            "id": "terrones-31-27",
+            "question": "¿Para qué se utilizan los tres puntos en las abreviaturas?",
+            "answer": "Indicar abreviaturas en trabajos y documentos masónicos, facilitando una escritura convencional.",
+            "comment": "Tema 31. Los autores distinguen esta función ritual de las interpretaciones simbólicas atribuidas a los tres puntos.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vida-del-taller",
+        "title": "Vida del Taller",
+        "description": "Asistencia, comunicación, obligaciones, visitas y fraternidad.",
+        "questions": [
+          {
+            "id": "vademecum-14",
+            "question": "¿Cómo debe justificar el Aprendiz su ausencia a una tenida?",
+            "answer": "Debe avisar con anticipación al Segundo Vigilante y explicar los motivos. También puede comunicarlo al Hospitalario según las pautas del Taller.",
+            "comment": "Si se le solicita disculpar a otro hermano, lo hace al concederse la palabra y cubre su óbolo en el Saco de Beneficencia. La justificación se considera conforme a las normas del Taller.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 6,
+                "pageEnd": 9
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 96
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 100,
+                "pageEnd": 101
+              }
+            ]
+          },
+          {
+            "id": "vademecum-19",
+            "question": "¿Cómo conoce el Aprendiz el calendario y el horario de las tenidas y dónde debe presentarse?",
+            "answer": "Debe consultar al Segundo Vigilante los días, horarios, Templo y actividades complementarias. Los hermanos se reúnen previamente en Pasos Perdidos.",
+            "comment": "Llegar con anticipación permite colaborar con la preparación del Templo y conocer sus elementos.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 8
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 88,
+                "pageEnd": 91
+              }
+            ]
+          },
+          {
+            "id": "vademecum-21",
+            "question": "¿Cómo debe vestirse un Aprendiz para asistir a tenida?",
+            "answer": "Con traje negro, camisa blanca, corbata oscura y zapatos, llevando siempre el mandil y la medalla de su Logia.",
+            "comment": "El Manual de Quiroga especifica zapatos y corbata negros. Explica que el mandil representa el trabajo masónico y que el Aprendiz lo utiliza con la baveta levantada.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 8
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 59,
+                "pageEnd": 60
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 88,
+                "pageEnd": 91
+              }
+            ]
+          },
+          {
+            "id": "vademecum-22",
+            "question": "¿A quién debe recurrir el Aprendiz para su instrucción, consultas y trabajos?",
+            "answer": "Al Segundo Vigilante, responsable de su instrucción, a quien debe acercar sus trabajos, dudas y propuestas.",
+            "comment": "También puede consultar a un Maestro del Cuadro y, si corresponde, al equipo de Docencia Masónica. Recibir instrucción de su grado es un derecho del Aprendiz y una responsabilidad de los Maestros.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 8
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 81,
+                "pageEnd": 87
+              },
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 7
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 130,
+                "pageEnd": 134
+              },
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 32"
+              }
+            ]
+          },
+          {
+            "id": "vademecum-24",
+            "question": "¿Cómo debe abonar el Aprendiz la cápita mensual?",
+            "answer": "El Aprendiz debe ponerse en contacto con el Tesorero de su Logia y abonar la cápita correspondiente. Mantenerse al día es responsabilidad de cada hermano.",
+            "comment": "Quiroga explica que las cápitas sostienen económicamente al Taller y a la Orden, y que el Tesorero administra esos fondos y atiende las obligaciones autorizadas.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 9
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 81,
+                "pageEnd": 87
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 130,
+                "pageEnd": 134
+              }
+            ]
+          },
+          {
+            "id": "vademecum-25",
+            "question": "¿Cuál es la finalidad del ágape posterior a la tenida?",
+            "answer": "Dar continuidad a la tenida en un ámbito fraterno, profundizar los vínculos y conocer a los hermanos en otras facetas de su vida.",
+            "comment": "Se recomienda especialmente participar. Las fuentes consultadas no establecen una obligación general de asistencia.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 9
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 102,
+                "pageEnd": 106
+              }
+            ]
+          },
+          {
+            "id": "vademecum-26",
+            "question": "¿Qué normativa debe conocer inicialmente el Aprendiz?",
+            "answer": "Los Reglamentos Generales de la Orden, especialmente los deberes y derechos de los afiliados y las logias, y el artículo 201, según la recomendación del Vademécum de 2015.",
+            "comment": "Quiroga también recomienda estudiar los derechos y deberes del primer grado y explica que instruirse y respetar las normas son obligaciones del masón. Consultá la edición vigente de los Reglamentos para comprobar la numeración actual.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 9
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 130,
+                "pageEnd": 134
+              }
+            ]
+          },
+          {
+            "id": "vademecum-27",
+            "question": "¿Qué debe tener en cuenta un Aprendiz al visitar otra Logia?",
+            "answer": "Avisá previamente al Segundo Vigilante, llevá mandil y medalla, presentate indicando tu grado y Logia y solicitá participar. Si llegás tarde, seguí las indicaciones del Guarda Templo. Al finalizar, corresponde transmitir los saludos de tu Taller según las pautas del grado y la delegación.",
+            "comment": "Quiroga indica que los aprendices de su Taller deben ir acompañados por al menos un Maestro y que, durante el saludo de la comitiva, los hermanos se ponen de pie y al orden. Confirmá con tu Vigilante las condiciones aplicables a tu Taller.",
+            "references": [
+              {
+                "sourceId": "vademecum-2015",
+                "pageStart": 9,
+                "pageEnd": 10
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 92
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 97,
+                "pageEnd": 98
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "columna-b",
+        "title": "Columna B",
+        "description": "Simbolismo y enseñanzas de la columna del Aprendiz.",
+        "questions": [
+          {
+            "id": "terrones-04-04",
+            "question": "¿Qué simboliza la red que cubre las granadas y los lirios de la Columna B?",
+            "answer": "Los vínculos espirituales que unen a la humanidad y la fraternidad universal entre los masones.",
+            "comment": "Tema 4. Es una interpretación de los autores, no una descripción histórica verificada.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 4"
+              }
+            ]
+          },
+          {
+            "id": "terrones-17-16",
+            "question": "¿Qué significa la Palabra Sagrada del Aprendiz y cómo se relaciona con la Columna B?",
+            "answer": "Tradicionalmente se traduce como «en él está la fuerza». La letra B de la columna del Norte simboliza esa palabra.",
+            "comment": "La fuerza puede interpretarse como fundamento firme de la acción y del trabajo interior. Las hipótesis etimológicas alternativas no se presentan como hechos lingüísticos comprobados.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 17"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 124,
+                "pageEnd": 126
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 73,
+                "pageEnd": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "etica-masonica",
+        "title": "Ética masónica",
+        "description": "Deberes, virtudes, vicios y conducta social.",
+        "questions": [
+          {
+            "id": "terrones-21-19",
+            "question": "¿Qué enseñanza transmite el concepto del verbo divino?",
+            "answer": "Invita a comprender y practicar la verdad, reconociendo la relación del ser humano con la naturaleza.",
+            "comment": "Se trata de una lectura filosófica particular del concepto, no de una fórmula religiosa universal. Las concepciones de la divinidad varían según la tradición y las convicciones personales.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 21"
+              }
+            ]
+          },
+          {
+            "id": "terrones-22-20",
+            "question": "¿Qué exige la tolerancia política?",
+            "answer": "Sostener las propias ideas respetando las opiniones ajenas y evitando que el interés personal domine el juicio.",
+            "comment": "Tema 22. Quiroga distingue el librepensamiento del fanatismo político y religioso.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 22"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 23,
+                "pageEnd": 25
+              }
+            ]
+          },
+          {
+            "id": "terrones-23-21",
+            "question": "¿Qué relación existe entre los deberes hacia uno mismo y los deberes hacia los demás?",
+            "answer": "El perfeccionamiento y cuidado de uno mismo permiten actuar de forma útil y desinteresada en beneficio de los demás.",
+            "comment": "Tema 23. Quiroga plantea el desarrollo de las propias capacidades al servicio del bien común.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 23"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 107,
+                "pageEnd": 109
+              }
+            ]
+          },
+          {
+            "id": "terrones-26-23",
+            "question": "¿Qué es el vicio?",
+            "answer": "Como un hábito que deforma la conducta al someterla a pasiones y deseos desordenados, perjudicando las buenas costumbres.",
+            "comment": "Tema 26. El texto menciona especialmente el fanatismo y la superstición como obstáculos al conocimiento.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 26"
+              }
+            ]
+          },
+          {
+            "id": "terrones-27-24",
+            "question": "¿Qué relación existe entre la virtud y la razón?",
+            "answer": "La virtud supone ejercitar la razón y llevar sus conclusiones a la práctica para perfeccionar la conducta humana.",
+            "comment": "Tema 27. No basta conocer un principio moral: es necesario convertirlo en acción.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 27"
+              }
+            ]
+          },
+          {
+            "id": "terrones-28-25",
+            "question": "¿Cuál es la finalidad de la moral social?",
+            "answer": "Mejorar las costumbres y promover la armonía, el bienestar y la felicidad de las personas que viven en sociedad.",
+            "comment": "Tema 28. Los autores distinguen la moral social de la moral familiar y privada.",
+            "references": [
+              {
+                "sourceId": "terrones-leon-33",
+                "section": "Tema 28"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "manual-quiroga-548",
+        "type": "pdf",
+        "title": "Manual del Aprendiz Masón",
+        "author": "R. L. Manuel Quiroga N.º 548",
+        "url": "https://drive.google.com/file/d/1t7BdVkmLKfZ4wK9HpKF-H6W7rq6Mw8nS/view"
+      },
+      {
+        "id": "vademecum-2015",
+        "title": "Vademécum para Aprendices — Respuestas útiles a dudas frecuentes",
+        "author": "Gran Logia de la Argentina de Libres y Aceptados Masones — Comisión de Docencia Masónica",
+        "edition": "Julio de 2015, 1.ª revisión",
+        "type": "pdf",
+        "url": "https://drive.google.com/file/d/152TEwSj8IqZaxK_A_jRRW81RagPMgElg/view"
+      },
+      {
+        "id": "terrones-leon-33",
+        "title": "Los 33 temas del Aprendiz Masón — Edición de estudio v2",
+        "author": "Adolfo Terrones Benítez y Alfonso León García",
+        "type": "web",
+        "url": "https://docs.google.com/document/d/1B8rqkVKcX4HMiacZuRqsxYGRlasj4U7cUJiztiqRhfw/edit"
+      },
+      {
+        "id": "cambridgeshire-mason-31",
+        "type": "pdf",
+        "title": "The Cambridgeshire Mason, issue 31",
+        "author": "Provincial Grand Lodge of Cambridgeshire",
+        "edition": "November 2023",
+        "url": "https://pglcambs.org.uk/wp-content/uploads/2023/11/The_Cambridgeshire_Mason_2023-31.pdf"
+      }
+    ],
+    "schemaVersion": 1
+  },
+  "removed": [
+    {
+      "from": "terrones-25-22",
+      "into": "quiroga-portico-04"
+    },
+    {
+      "from": "quiroga-iniciacion-06",
+      "into": "quiroga-iniciacion-03"
+    },
+    {
+      "from": "quiroga-iniciacion-09",
+      "into": "quiroga-iniciacion-08"
+    },
+    {
+      "from": "terrones-30-26",
+      "into": "quiroga-iniciacion-10"
+    },
+    {
+      "from": "quiroga-tenidas-02",
+      "into": "quiroga-tenidas-01"
+    },
+    {
+      "from": "quiroga-tenidas-03",
+      "into": "quiroga-tenidas-01"
+    },
+    {
+      "from": "quiroga-tenidas-05",
+      "into": "quiroga-tenidas-08"
+    },
+    {
+      "from": "quiroga-tenidas-07",
+      "into": "quiroga-tenidas-08"
+    },
+    {
+      "from": "vademecum-16",
+      "into": "vademecum-15"
+    },
+    {
+      "from": "terrones-11-11",
+      "into": "tres-pequenas-luces"
+    },
+    {
+      "from": "quiroga-aprendiz-02",
+      "into": "quiroga-aprendiz-01"
+    },
+    {
+      "from": "quiroga-aprendiz-03",
+      "into": "quiroga-aprendiz-01"
+    },
+    {
+      "from": "quiroga-aprendiz-05",
+      "into": "quiroga-aprendiz-01"
+    },
+    {
+      "from": "terrones-04-05",
+      "into": "quiroga-aprendiz-01"
+    },
+    {
+      "from": "terrones-12-12",
+      "into": "quiroga-aprendiz-04"
+    },
+    {
+      "from": "vademecum-18",
+      "into": "vademecum-22"
+    },
+    {
+      "from": "vademecum-20",
+      "into": "vademecum-19"
+    }
+  ],
+  "review": "2026-12-08"
+}
