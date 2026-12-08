@@ -1,12 +1,86 @@
 import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
+import {createHash,createHmac} from 'node:crypto';
 import {validateLibrary} from './validate.js';
+
 const port=Number(process.env.PORT || 3001);
+const base=process.env.R2_PUBLIC_URL?.replace(/\/+$/,'');
+const local=JSON.parse(await readFile(new URL('./content/library.json',import.meta.url),'utf8'));
+function checked(data){const errors=validateLibrary(data);if(errors.length)throw Error(errors.join('; '));return data;}
+checked(local);
+const sha=x=>createHash('sha256').update(x).digest('hex');
+const mac=(key,x)=>createHmac('sha256',key).update(x).digest();
+const encode=x=>encodeURIComponent(x).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
+const indexKey='published/index.json';
+let cached=local,lastRefresh=0,inFlight,source='local';
+
+async function s3(method,key,data,conditional=false){
+ const endpoint=new URL(process.env.R2_ENDPOINT);
+ if(endpoint.protocol!=='https:'||!endpoint.hostname.endsWith('.r2.cloudflarestorage.com'))throw Error('R2 endpoint inválido');
+ const bucket=process.env.R2_BUCKET;
+ const region=process.env.R2_REGION||'auto';
+ const path='/'+[bucket,...key.split('/')].map(encode).join('/');
+ const body=data===undefined?'':JSON.stringify(data);
+ const stamp=new Date().toISOString().replace(/[:-]|\.\d{3}/g,'');
+ const date=stamp.slice(0,8),scope=date+'/'+region+'/s3/aws4_request';
+ const headers={'host':endpoint.host,'x-amz-content-sha256':sha(body),'x-amz-date':stamp};
+ if(data!==undefined)headers['content-type']='application/json';
+ if(conditional)headers['if-none-match']='*';
+ const names=Object.keys(headers).sort();
+ const canonical=method+'\n'+path+'\n\n'+names.map(k=>k+':'+headers[k]+'\n').join('')+'\n'+names.join(';')+'\n'+sha(body);
+ const signingKey=mac(mac(mac(mac('AWS4'+process.env.R2_SECRET_ACCESS_KEY,date),region),'s3'),'aws4_request');
+ headers.authorization='AWS4-HMAC-SHA256 Credential='+process.env.R2_ACCESS_KEY_ID+'/'+scope+', SignedHeaders='+names.join(';')+', Signature='+mac(signingKey,'AWS4-HMAC-SHA256\n'+stamp+'\n'+scope+'\n'+sha(canonical)).toString('hex');
+ const r=await fetch(endpoint.origin+path,{method,headers,...(data!==undefined?{body}:{}),signal:AbortSignal.timeout(15000)});
+ if(!r.ok&&r.status!==404&&r.status!==412)throw Error('R2 '+method+' HTTP '+r.status);
+ return r;
+}
+async function seed(){
+ if(process.env.RAILWAY_ENVIRONMENT_NAME!=='development'||process.env.R2_BOOTSTRAP!=='true')return;
+ for(const k of ['R2_ENDPOINT','R2_BUCKET','R2_ACCESS_KEY_ID','R2_SECRET_ACCESS_KEY'])if(!process.env[k])throw Error('Variable requerida: '+k);
+ const existing=await s3('HEAD',indexKey);
+ if(existing.ok){console.log('R2: índice publicado existente; sin cambios');return;}
+ if(existing.status!==404)throw Error('No se pudo comprobar el índice');
+ const version=sha(JSON.stringify(local)).slice(0,24);
+ const prefix='published/versions/'+version+'/';
+ const sources=prefix+'sources.json';
+ const collections=local.collections.map(c=>({id:c.id,path:prefix+'collections/'+c.id+'.json'}));
+ for(const [key,value] of [[sources,local.sources],...local.collections.map((c,i)=>[collections[i].path,c])]){
+  const r=await s3('PUT',key,value,true);if(!r.ok&&r.status!==412)throw Error('No se pudo publicar '+key);
+ }
+ const r=await s3('PUT',indexKey,{schemaVersion:1,version,sources,collections},true);
+ if(!r.ok&&r.status!==412)throw Error('No se pudo publicar el índice');
+ console.log('R2: publicación inicial completada ('+local.collections.reduce((n,c)=>n+c.questions.length,0)+' preguntas)');
+}
+async function getJson(key){
+ if(typeof key!=='string'||!/^published\/(?:index\.json|versions\/[a-f0-9]{24}\/(?:sources\.json|collections\/[a-z0-9-]+\.json))$/.test(key))throw Error('Ruta de contenido inválida');
+ const r=await fetch(base+'/'+key,{signal:AbortSignal.timeout(8000),cache:'no-store',redirect:'error'});
+ if(!r.ok)throw Error('Contenido HTTP '+r.status);
+ return r.json();
+}
+async function refresh(){
+ if(!base)return cached;
+ if(Date.now()-lastRefresh<60000)return cached;
+ if(inFlight)return inFlight;
+ inFlight=(async()=>{
+  try{
+   const index=await getJson(indexKey);
+   if(index.schemaVersion!==1||!Array.isArray(index.collections)||!index.collections.length||!/^([a-f0-9]{24})$/.test(index.version))throw Error('Índice inválido');
+   const prefix='published/versions/'+index.version+'/';
+   if(index.sources!==prefix+'sources.json'||index.collections.some(c=>!c||! /^[a-z0-9][a-z0-9-]*$/.test(c.id)||c.path!==prefix+'collections/'+c.id+'.json'))throw Error('Rutas de índice inválidas');
+   const [sources,...collections]=await Promise.all([getJson(index.sources),...index.collections.map(c=>getJson(c.path))]);
+   if(collections.some((c,i)=>c.id!==index.collections[i].id))throw Error('Colección incorrecta');
+   cached=checked({schemaVersion:1,sources,collections});source='r2';
+  }catch(e){console.warn('R2 lectura: '+e.message+'; se conserva '+source);}
+  finally{lastRefresh=Date.now();inFlight=undefined;}
+  return cached;
+ })();
+ return inFlight;
+}
 createServer(async (req,res)=>{
-  res.setHeader('Content-Type','application/json; charset=utf-8');
-  if(req.method!=='GET'){res.writeHead(405,{Allow:'GET'});return res.end(JSON.stringify({error:'Método no permitido'}));}
-  if(req.url==='/api/health') return res.end(JSON.stringify({status:'ok'}));
-  if(req.url!=='/api/library'){res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
-  try {const data=await readFile(new URL('./content/library.json',import.meta.url),'utf8'); const errors=validateLibrary(JSON.parse(data)); if(errors.length){console.error(errors);throw Error('Invalid library');} res.end(data);}
-  catch {res.writeHead(500);res.end(JSON.stringify({error:'No se pudo cargar la biblioteca'}));}
-}).listen(port,()=>console.log('API en puerto '+port));
+ res.setHeader('Content-Type','application/json; charset=utf-8');
+ res.setHeader('Cache-Control','no-store');
+ if(req.method!=='GET'){res.writeHead(405,{Allow:'GET'});return res.end(JSON.stringify({error:'Método no permitido'}));}
+ if(req.url==='/api/health')return res.end(JSON.stringify({status:'ok',contentSource:source}));
+ if(req.url!=='/api/library'){res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
+ res.end(JSON.stringify(await refresh()));
+}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();}catch(e){console.error('R2 migración: '+e.message);}await refresh();})()});
