@@ -65,10 +65,10 @@ async function publishImport(file){
  const signedJson=async key=>{const r=await s3('GET',key);if(!r.ok)throw Error('R2 GET '+r.status+' '+key);return r.json();};
  const [sources,...collections]=await Promise.all([signedJson(index.sources),...index.collections.map(c=>signedJson(c.path))]);
  const library=checked({schemaVersion:1,sources,collections});
- if(library.sources.some(s=>s.id===patch.source.id)){console.log(file+': importación ya publicada; sin cambios');return;}
+ if(patch.source?library.sources.some(s=>s.id===patch.source.id):patch.added.every(({card})=>library.collections.some(c=>c.questions.some(q=>q.id===card.id)))){console.log(file+': importación ya publicada; sin cambios');return;}
  if(patch.expectedVersion&&index.version!==patch.expectedVersion)throw Error('Versión de origen cambió: '+index.version+'; importación detenida');
  if(patch.requiresSource&&!library.sources.some(s=>s.id===patch.requiresSource))throw Error('Importación previa requerida: '+patch.requiresSource);
- library.sources.push(patch.source);
+ if(patch.source)library.sources.push(patch.source);
  for(const collection of patch.newCollections){if(library.collections.some(c=>c.id===collection.id))throw Error('Categoría duplicada');library.collections.push(collection);}
  const questions=new Map(library.collections.flatMap(c=>c.questions.map(q=>[q.id,q])));
  for(const {collectionId,card} of patch.added){
@@ -135,4 +135,4 @@ createServer(async (req,res)=>{
  if(path==='/api/health'||path==='/health'){await refresh();return res.end(JSON.stringify({status:'ok',contentSource:source}));}
  if(path!=='/api/library'&&path!=='/library'){console.warn('Ruta API no encontrada: '+path);res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
  res.end(JSON.stringify(await refresh()));
-}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
+}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
