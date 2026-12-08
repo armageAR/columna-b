@@ -87,8 +87,21 @@ async function publishImport(file){
   const r=await s3('PUT',key,value,true);if(!r.ok&&r.status!==412)throw Error('No se pudo publicar '+key);
   const actual=await signedJson(key);if(JSON.stringify(actual)!==JSON.stringify(value))throw Error('Objeto no coincide: '+key);
  }
- const result=await s3('PUT',indexKey,{schemaVersion:1,version,sources:nextSources,collections:nextCollections},etag);
- if(!result.ok)throw Error('Índice no actualizado: '+result.status);
+ const nextIndex={schemaVersion:1,version,sources:nextSources,collections:nextCollections};
+ // Keep the compare-and-swap guard; try the alternate ETag representation only
+ // after confirming the signed origin still holds the exact same index.
+ let result=await s3('PUT',indexKey,nextIndex,etag);
+ if(result.status===412){
+  const latest=await s3('GET',indexKey);
+  if(!latest.ok)throw Error('No se pudo verificar el índice tras 412');
+  const latestIndex=await latest.json();
+  if(latestIndex.version===version){console.log(file+': publicación concurrente confirmada: '+count+' preguntas');return;}
+  if(JSON.stringify(latestIndex)!==JSON.stringify(index)||latest.headers.get('etag')!==etag)throw Error('Conflicto real de publicación; índice cambió');
+  const alternate=etag.startsWith('"')?etag.slice(1,-1):'"'+etag+'"';
+  console.log('R2: reintento condicional con formato alternativo de ETag');
+  result=await s3('PUT',indexKey,nextIndex,alternate);
+ }
+ if(!result.ok)throw Error('Índice no actualizado: '+result.status+'; '+(await result.text()).slice(0,300));
  const readback=await signedJson(indexKey);if(readback.version!==version)throw Error('Versión publicada no coincide');
  console.log(file+': publicación confirmada: '+count+' preguntas; versión '+version);
 }
