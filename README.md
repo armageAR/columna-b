@@ -1,10 +1,12 @@
 # Columna B
+Aplicación pública de estudio para Aprendices, sin cuentas. Monorepo React/TypeScript/Vite y Node.js con contenidos JSON.
 
-Aplicación pública de estudio y autoevaluación, mobile first, sin cuentas.
+## Desarrollo local (Node 22)
+Terminal 1: `cd backend && npm start`
+Terminal 2: `cd frontend && npm install && npm run dev`
+Para producción servir frontend/dist y redirigir /api al backend en el mismo origen.
 
-- `frontend/`: React + TypeScript + Vite.
-- `backend/`: API Node.js y colecciones JSON.
+## Contenido
+Editar backend/content/library.json. Las referencias apuntan a sources mediante sourceId, con pageStart/pageEnd o startSeconds/endSeconds. Drive no garantiza saltos directos de página. YouTube abre desde el inicio indicado, sin detenerse al final. No inventar referencias.
 
-## Desarrollo
-
-Ejecutar `npm install` y `npm run dev` en cada directorio. Backend en puerto 3001; frontend en 5173.
+Pendientes: PWA, progreso local, búsqueda, importación y validación JSON Schema, CI y despliegue.
