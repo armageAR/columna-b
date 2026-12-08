@@ -135,4 +135,4 @@ createServer(async (req,res)=>{
  if(path==='/api/health'||path==='/health'){await refresh();return res.end(JSON.stringify({status:'ok',contentSource:source}));}
  if(path!=='/api/library'&&path!=='/library'){console.warn('Ruta API no encontrada: '+path);res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
  res.end(JSON.stringify(await refresh()));
-}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
+}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');await publishImport('import-columnas-dignidades.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
