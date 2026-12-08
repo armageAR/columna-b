@@ -1,26 +1,542 @@
 {
   "collections": [
     {
-      "id": "demo",
-      "title": "Colección de demostración",
-      "description": "Ejemplos de funcionamiento, no material bibliográfico validado.",
+      "id": "quiroga-portico",
+      "title": "En el pórtico",
+      "description": "Fundamentos, historia y pensamiento masónico.",
       "questions": [
         {
-          "id": "demo-1",
-          "question": "¿Qué diferencia hay entre memorizar y comprender?",
-          "answer": "Memorizar permite recordar información; comprender permite explicarla y aplicarla.",
-          "comment": "Intentá explicar el concepto con tus propias palabras.",
-          "references": []
+          "id": "quiroga-portico-01",
+          "question": "¿Cuál es la finalidad de la masonería según el manual?",
+          "answer": "El desarrollo moral, intelectual y espiritual de sus integrantes.",
+          "comment": "El mejoramiento individual tiene una dimensión social: aprender a vivir y actuar mejor.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 17,
+              "pageEnd": 18
+            }
+          ]
         },
         {
-          "id": "demo-2",
-          "question": "¿Para qué sirve consultar una fuente original?",
-          "answer": "Para contrastar la interpretación con el contenido de la fuente y conocer su contexto.",
-          "references": []
+          "id": "quiroga-portico-02",
+          "question": "¿Por qué se considera iniciática a la masonería?",
+          "answer": "Porque la ceremonia de iniciación introduce al candidato en una nueva forma de comprender sus símbolos.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 17,
+              "pageEnd": 18
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-03",
+          "question": "¿Qué significa que la masonería sea progresista?",
+          "answer": "Que confía en la posibilidad de construir un futuro mejor mediante el esfuerzo y el amor.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 17,
+              "pageEnd": 18
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-04",
+          "question": "¿Qué significa su carácter filantrópico?",
+          "answer": "Que sitúa el amor a la humanidad como motivo de la acción humana.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 17,
+              "pageEnd": 18
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-05",
+          "question": "¿Cómo propone la masonería alcanzar el autoconocimiento?",
+          "answer": "Mediante la reflexión sobre símbolos y alegorías.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 17,
+              "pageEnd": 18
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-06",
+          "question": "¿En qué se diferencian la masonería operativa y la especulativa?",
+          "answer": "La primera se ocupa de la construcción material; la segunda emplea su simbolismo para la formación filosófica y práctica.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 19,
+              "pageEnd": 22
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-07",
+          "question": "¿Por qué resulta difícil documentar los orígenes de la masonería operativa?",
+          "answer": "Porque buena parte de su tradición se transmitía oralmente y de manera reservada.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 19,
+              "pageEnd": 22
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-08",
+          "question": "¿En qué se funda el librepensamiento?",
+          "answer": "En el examen racional de las ideas, en lugar de aceptarlas únicamente por autoridad o tradición.",
+          "comment": "Una aplicación concreta es revisar las propias convicciones con el mismo criterio que las ajenas.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 23,
+              "pageEnd": 25
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-09",
+          "question": "¿Por qué el laicismo no equivale al ateísmo?",
+          "answer": "Porque el laicismo busca evitar la imposición pública de creencias, sin negar la libertad religiosa individual.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 23,
+              "pageEnd": 25
+            }
+          ]
+        },
+        {
+          "id": "quiroga-portico-10",
+          "question": "¿Qué representan los landmarks o linderos?",
+          "answer": "Principios constitutivos destinados a establecer los límites fundamentales de la masonería.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 33,
+              "pageEnd": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quiroga-iniciacion",
+      "title": "La iniciación",
+      "description": "Sentido ético y simbólico de la ceremonia de ingreso.",
+      "questions": [
+        {
+          "id": "quiroga-iniciacion-01",
+          "question": "¿Qué simboliza desprenderse de los bienes materiales antes de la iniciación?",
+          "answer": "Abandonar la vanidad y reconocer la igualdad entre los hermanos.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 49
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-02",
+          "question": "¿Puede el candidato desistir de la iniciación?",
+          "answer": "Sí. Su participación debe ser voluntaria y puede manifestar que no desea continuar.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 49
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-03",
+          "question": "¿Cuál es el propósito de la Cámara de Reflexión?",
+          "answer": "Favorecer la introspección del candidato, no intimidarlo.",
+          "comment": "La soledad y sus símbolos invitan a examinar las propias motivaciones.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 50,
+              "pageEnd": 51
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-04",
+          "question": "¿Qué invitan a considerar los símbolos de la muerte y del tiempo en la Cámara?",
+          "answer": "La brevedad de la vida y la necesidad de aprovecharla conscientemente.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 50,
+              "pageEnd": 51
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-05",
+          "question": "¿Qué enseñanza transmite la inscripción VITRIOL según el manual?",
+          "answer": "Buscar en el propio interior, reconocer errores y rectificar para alcanzar mayor sabiduría.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 50,
+              "pageEnd": 51
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-06",
+          "question": "¿Qué representa la purificación por la tierra?",
+          "answer": "Una transición inicial hacia la exploración de uno mismo.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 50,
+              "pageEnd": 51
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-07",
+          "question": "¿Qué representa la tenue vela de la Cámara de Reflexión?",
+          "answer": "La esperanza de superar la oscuridad mediante el camino de transformación.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 50,
+              "pageEnd": 51
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-08",
+          "question": "¿Cuál es el objetivo del interrogatorio de iniciación?",
+          "answer": "Conocer las convicciones y la disposición moral del candidato, especialmente respecto de los principios de la Orden.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 52
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-09",
+          "question": "¿Por qué el interrogatorio no es un examen académico?",
+          "answer": "Porque busca sinceridad y conocer al candidato, no calificar respuestas como correctas o incorrectas.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 52
+            }
+          ]
+        },
+        {
+          "id": "quiroga-iniciacion-10",
+          "question": "¿Qué representan los tres viajes simbólicos de la iniciación?",
+          "answer": "Etapas del camino de evolución personal, durante las cuales el candidato se enfrenta simbólicamente a aspectos de la vida.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 53,
+              "pageEnd": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quiroga-tenidas",
+      "title": "Las tenidas",
+      "description": "Ritual, palabra, símbolos y organización del trabajo.",
+      "questions": [
+        {
+          "id": "quiroga-tenidas-01",
+          "question": "¿Qué función cumple el ritual en una tenida?",
+          "answer": "Ordenar el trabajo colectivo y establecer momentos para tratar los distintos asuntos.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 67
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-02",
+          "question": "¿Cómo contribuye el respeto del ritual a la armonía?",
+          "answer": "Facilita que las opiniones sean escuchadas dentro de un marco común.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 67
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-03",
+          "question": "¿Qué función simbólica pueden cumplir las ceremonias?",
+          "answer": "Comunicar enseñanzas mediante alegorías y estimular la conciencia de los participantes.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 67
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-04",
+          "question": "¿Qué significa pedir las herramientas en logia?",
+          "answer": "Solicitar la palabra para aportar al trabajo masónico.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 68,
+              "pageEnd": 70
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-05",
+          "question": "¿Cómo debe ser un aporte oral en tenida?",
+          "answer": "Claro, pertinente, prudente y breve, dejando espacio para los demás.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 68,
+              "pageEnd": 70
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-06",
+          "question": "¿En qué orden circula la palabra según el manual?",
+          "answer": "Primero por la Columna Norte, luego por la Sur y finalmente por Oriente.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 68,
+              "pageEnd": 70
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-07",
+          "question": "¿Por qué los aportes de los hermanos complementan un trabajo?",
+          "answer": "Porque incorporan nuevas perspectivas y permiten transformar una reflexión individual en una construcción colectiva.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 68,
+              "pageEnd": 70
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-08",
+          "question": "¿Pueden los aprendices tomar la palabra según este manual?",
+          "answer": "Sí, en la logia que elaboró el manual pueden leer y comentar trabajos, siguiendo el ritual.",
+          "comment": "El propio manual aclara que esta práctica puede variar según el rito y los usos de cada logia.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 68,
+              "pageEnd": 70
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-09",
+          "question": "¿Qué elementos constituyen las Tres Grandes Luces?",
+          "answer": "La Escuadra, el Compás y el Libro de la Ley Sagrada.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 71,
+              "pageEnd": 72
+            }
+          ]
+        },
+        {
+          "id": "quiroga-tenidas-10",
+          "question": "¿Qué representan las columnas B y J situadas al Occidente?",
+          "answer": "Las columnas del templo de Salomón y el umbral simbólico entre el ámbito profano y el espacio consagrado.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 73,
+              "pageEnd": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quiroga-aprendiz",
+      "title": "El Aprendiz",
+      "description": "Trabajo interior, herramientas y simbolismo del primer grado.",
+      "questions": [
+        {
+          "id": "quiroga-aprendiz-01",
+          "question": "¿En qué consiste el trabajo simbólico del Aprendiz?",
+          "answer": "En desbastar su propia piedra en bruto para desarrollar sus capacidades y mejorar como persona.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-02",
+          "question": "¿Qué representa la piedra en bruto?",
+          "answer": "El estado inicial del individuo y las posibilidades de transformación que todavía no ha desarrollado.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-03",
+          "question": "¿Por qué el Aprendiz es a la vez obrero y materia prima?",
+          "answer": "Porque realiza el trabajo de transformación sobre sí mismo.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-04",
+          "question": "¿Qué herramientas utiliza el Aprendiz para el desbaste inicial?",
+          "answer": "El mazo y el cincel.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-05",
+          "question": "¿Por qué el autoconocimiento es necesario para el trabajo del Aprendiz?",
+          "answer": "Porque permite identificar imperfecciones y orientar el esfuerzo hacia el ideal que se busca alcanzar.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-06",
+          "question": "¿Qué actitud debe adoptar el Aprendiz frente al conocimiento?",
+          "answer": "Una actitud activa de búsqueda, acompañada de humildad y disposición para escuchar.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-07",
+          "question": "¿Qué equilibrio debe cultivar respecto de sus convicciones?",
+          "answer": "La firmeza para sostenerlas y la humildad para reconocer que otras perspectivas pueden ser igualmente válidas.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 107,
+              "pageEnd": 109
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-08",
+          "question": "¿Cuál es la joya del grado de Aprendiz?",
+          "answer": "La plomada, instrumento utilizado para comprobar la verticalidad de una construcción.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 114,
+              "pageEnd": 116
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-09",
+          "question": "¿Qué número caracteriza simbólicamente al primer grado?",
+          "answer": "El número tres, presente en diversos símbolos y elementos del grado.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 121,
+              "pageEnd": 122
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-10",
+          "question": "¿Qué función tiene el Cuadro del Aprendiz?",
+          "answer": "Reunir los símbolos del grado y favorecer su observación y reflexión.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 135,
+              "pageEnd": 136
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-11",
+          "question": "¿Qué simboliza el pavimento de mosaicos blancos y negros?",
+          "answer": "La coexistencia de los opuestos en la vida y la necesidad de cultivar el equilibrio.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 137
+            }
+          ]
+        },
+        {
+          "id": "quiroga-aprendiz-12",
+          "question": "¿Qué virtudes representan las cuatro borlas del Cuadro?",
+          "answer": "La templanza, la justicia, la fortaleza y la prudencia.",
+          "references": [
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 135,
+              "pageEnd": 136
+            }
+          ]
         }
       ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "id": "manual-quiroga-548",
+      "type": "pdf",
+      "title": "Manual del Aprendiz Masón",
+      "author": "R. L. Manuel Quiroga N.º 548",
+      "url": "https://drive.google.com/file/d/1t7BdVkmLKfZ4wK9HpKF-H6W7rq6Mw8nS/view"
+    }
+  ],
   "schemaVersion": 1
 }
