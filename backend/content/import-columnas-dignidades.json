@@ -1,0 +1,74 @@
+{
+  "source": {
+    "id": "cambridgeshire-mason-31",
+    "type": "pdf",
+    "title": "The Cambridgeshire Mason, issue 31",
+    "author": "Provincial Grand Lodge of Cambridgeshire",
+    "edition": "November 2023",
+    "url": "https://pglcambs.org.uk/wp-content/uploads/2023/11/The_Cambridgeshire_Mason_2023-31.pdf"
+  },
+  "expectedVersion": "e098706e86f13a21c8697dab",
+  "requiresSource": "terrones-leon-33",
+  "newCollections": [],
+  "added": [
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "columna-venerable",
+        "question": "¿Qué columna representa al Venerable Maestro, cómo se describe y qué simboliza?",
+        "answer": "La columna jónica. Se caracteriza por su fuste estriado y su capitel adornado con volutas en espiral. Simboliza la Sabiduría.",
+        "comment": "Es necesaria para concebir la obra, orientar las decisiones y dirigir los trabajos. Esta correspondencia se refiere al pilar simbólico de la dignidad, no necesariamente a la columneta que se coloca en su sitial, cuya forma y uso dependen del ritual.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 5: Las doce columnas"
+          },
+          {
+            "sourceId": "cambridgeshire-mason-31",
+            "pageStart": 11
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "columna-primer-vigilante",
+        "question": "¿Qué columna representa al Primer Vigilante, cómo se describe y qué simboliza?",
+        "answer": "La columna dórica. Se caracteriza por su aspecto robusto, su fuste estriado y su capitel sencillo, compuesto por el equino y el ábaco. Simboliza la Fuerza.",
+        "comment": "Representa el esfuerzo y la perseverancia necesarios para sostener y realizar la obra. Esta correspondencia se refiere al pilar simbólico de la dignidad, no necesariamente a la columneta que se coloca en su sitial, cuya forma y uso dependen del ritual.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 5: Las doce columnas"
+          },
+          {
+            "sourceId": "cambridgeshire-mason-31",
+            "pageStart": 11
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "columna-segundo-vigilante",
+        "question": "¿Qué columna representa al Segundo Vigilante, cómo se describe y qué simboliza?",
+        "answer": "La columna corintia. Se caracteriza por su fuste estriado y su capitel ricamente ornamentado con hojas de acanto y otros motivos vegetales. Simboliza la Belleza.",
+        "comment": "Representa la armonía, la proporción y la perfección que deben acompañar la obra. Esta correspondencia se refiere al pilar simbólico de la dignidad, no necesariamente a la columneta que se coloca en su sitial, cuya forma y uso dependen del ritual.",
+        "references": [
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 5: Las doce columnas"
+          },
+          {
+            "sourceId": "cambridgeshire-mason-31",
+            "pageStart": 11
+          }
+        ]
+      }
+    }
+  ],
+  "updates": [],
+  "total": 98
+}
