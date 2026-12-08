@@ -1,0 +1,28 @@
+{
+  "expectedVersion": "0c3b0f8d0de646d8faa26ee0",
+  "requiresSource": "manual-quiroga-548",
+  "newCollections": [],
+  "added": [
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "marcha-aprendiz-ejecucion",
+        "question": "¿Cómo se ejecuta la marcha del Aprendiz?",
+        "answer": "Situado entre Columnas y al Orden, el Aprendiz realiza tres pasos en línea recta hacia Oriente, manteniendo el cuerpo erguido. Cada paso se inicia con el pie izquierdo y se arrastra el derecho hasta reunir ambos pies formando una escuadra. Los pasos miden, respectivamente, 9, 12 y 15 pulgadas. Al finalizar, saluda al Venerable Maestro, al Primer Vigilante y al Segundo Vigilante.",
+        "comment": "La progresión de los pasos evoca el avance desde la ignorancia hacia la sabiduría. La rectitud del recorrido y las escuadras recuerdan la rectitud de las acciones. El arrastre del pie derecho simboliza los vicios y las pasiones que se deben rectificar. Las medidas corresponden a la descripción del Manual de Quiroga; la ejecución concreta debe ajustarse al Ritual vigente del Taller.",
+        "references": [
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 123
+          },
+          {
+            "sourceId": "terrones-leon-33",
+            "section": "Tema 18: La marcha del Aprendiz"
+          }
+        ]
+      }
+    }
+  ],
+  "updates": [],
+  "total": 82
+}
