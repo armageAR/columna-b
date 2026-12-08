@@ -1,0 +1,751 @@
+{
+  "expectedVersion": "da751f60a5c7ecb64fc156e6",
+  "source": {
+    "id": "vademecum-2015",
+    "title": "Vademécum para Aprendices — Respuestas útiles a dudas frecuentes",
+    "author": "Gran Logia de la Argentina de Libres y Aceptados Masones — Comisión de Docencia Masónica",
+    "edition": "Julio de 2015, 1.ª revisión",
+    "type": "pdf",
+    "url": "https://drive.google.com/file/d/152TEwSj8IqZaxK_A_jRRW81RagPMgElg/view"
+  },
+  "newCollections": [
+    {
+      "id": "vida-del-taller",
+      "title": "Vida del Taller",
+      "description": "Asistencia, comunicación, obligaciones, visitas y fraternidad.",
+      "questions": [
+        {
+          "id": "vademecum-14",
+          "question": "¿A quién y cómo debo avisar si no puedo asistir a una tenida?",
+          "answer": "Avisá con anticipación al Segundo Vigilante, explicando el motivo de la ausencia. El Vademécum también menciona la posibilidad de comunicarlo al Hospitalario. Si te piden disculpar a otro hermano, hacelo cuando se conceda la palabra y cubrí el Saco de Beneficencia por él.",
+          "comment": "Quiroga considera que avisar es una muestra de respeto hacia los hermanos y explica que cubrir el Saco por el ausente significa realizar el óbolo en su nombre.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 6,
+              "pageEnd": 9
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 96
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 100,
+              "pageEnd": 101
+            }
+          ]
+        },
+        {
+          "id": "vademecum-18",
+          "question": "¿A quién recurro si tengo una duda que no está en el Ritual o en el Vademécum?",
+          "answer": "En primer lugar, al Segundo Vigilante o a un Maestro del Cuadro. El Vademécum también contempla consultar al equipo de Docencia Masónica.",
+          "comment": "El Manual de Quiroga reconoce el derecho del Aprendiz a recibir la instrucción correspondiente a su grado.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 7
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 130,
+              "pageEnd": 134
+            }
+          ]
+        },
+        {
+          "id": "vademecum-19",
+          "question": "¿Cómo conozco el calendario de tenidas de mi Logia?",
+          "answer": "El Segundo Vigilante debe informarte los días, el Templo habitual y las actividades complementarias, como los ágapes. También podés consultar a otros miembros del Taller.",
+          "comment": "Quiroga recomienda conocer el calendario regular de las tenidas para poder organizar la asistencia.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 8
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 88,
+              "pageEnd": 91
+            }
+          ]
+        },
+        {
+          "id": "vademecum-20",
+          "question": "¿A qué hora y dónde debo presentarme el día de la tenida?",
+          "answer": "Consultá al Segundo Vigilante el horario y el lugar establecidos por la Logia. Los hermanos se reúnen previamente en Pasos Perdidos para ingresar al Templo.",
+          "comment": "Llegar con anticipación permite que los aprendices colaboren con la preparación del Templo y aprendan sobre la ubicación y significado de sus elementos.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 8
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 88,
+              "pageEnd": 91
+            }
+          ]
+        },
+        {
+          "id": "vademecum-21",
+          "question": "¿Cómo debe vestirse un Aprendiz para asistir a tenida?",
+          "answer": "Con traje negro, camisa blanca, corbata oscura y zapatos, llevando siempre el mandil y la medalla de su Logia.",
+          "comment": "El Manual de Quiroga especifica zapatos y corbata negros. Explica que el mandil representa el trabajo masónico y que el Aprendiz lo utiliza con la baveta levantada.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 8
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 59,
+              "pageEnd": 60
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 88,
+              "pageEnd": 91
+            }
+          ]
+        },
+        {
+          "id": "vademecum-22",
+          "question": "¿Con qué oficial debe mantener contacto habitual el Aprendiz?",
+          "answer": "Con el Segundo Vigilante, responsable de su instrucción. A él debe acercarle los trabajos, dudas, consultas y propuestas.",
+          "comment": "Quiroga explica que ambos Vigilantes colaboran en la dirección del Taller y que el Segundo tiene a su cargo la instrucción de los aprendices.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 8
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 81,
+              "pageEnd": 87
+            }
+          ]
+        },
+        {
+          "id": "vademecum-24",
+          "question": "¿Cómo y a quién debo abonar la cápita mensual?",
+          "answer": "El Aprendiz debe ponerse en contacto con el Tesorero de su Logia y abonar la cápita correspondiente. Mantenerse al día es responsabilidad de cada hermano.",
+          "comment": "Quiroga explica que las cápitas sostienen económicamente al Taller y a la Orden, y que el Tesorero administra esos fondos y atiende las obligaciones autorizadas.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 9
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 81,
+              "pageEnd": 87
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 130,
+              "pageEnd": 134
+            }
+          ]
+        },
+        {
+          "id": "vademecum-25",
+          "question": "¿Es obligatoria la participación en el ágape posterior a la tenida?",
+          "answer": "El Vademécum destaca que es muy importante participar porque el ágape continúa la vida fraterna de la tenida, aunque no establece expresamente una obligación general de asistencia.",
+          "comment": "Quiroga señala que la finalidad del ágape es consolidar la fraternidad y los vínculos entre los hermanos, más allá de compartir una comida.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 9
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 102,
+              "pageEnd": 106
+            }
+          ]
+        },
+        {
+          "id": "vademecum-26",
+          "question": "¿Qué normativa debe conocer inicialmente el Aprendiz?",
+          "answer": "Los Reglamentos Generales de la Orden, especialmente los deberes y derechos de los afiliados y las logias, y el artículo 201, según la recomendación del Vademécum de 2015.",
+          "comment": "Quiroga también recomienda estudiar los derechos y deberes del primer grado y explica que instruirse y respetar las normas son obligaciones del masón. Consultá la edición vigente de los Reglamentos para comprobar la numeración actual.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 9
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 130,
+              "pageEnd": 134
+            }
+          ]
+        },
+        {
+          "id": "vademecum-27",
+          "question": "¿Qué debe tener en cuenta un Aprendiz al visitar otra Logia?",
+          "answer": "Avisá previamente al Segundo Vigilante, llevá mandil y medalla, presentate indicando tu grado y Logia y solicitá participar. Si llegás tarde, seguí las indicaciones del Guarda Templo. Al finalizar, corresponde transmitir los saludos de tu Taller según las pautas del grado y la delegación.",
+          "comment": "Quiroga indica que los aprendices de su Taller deben ir acompañados por al menos un Maestro y que, durante el saludo de la comitiva, los hermanos se ponen de pie y al orden. Confirmá con tu Vigilante las condiciones aplicables a tu Taller.",
+          "references": [
+            {
+              "sourceId": "vademecum-2015",
+              "pageStart": 9,
+              "pageEnd": 10
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 92
+            },
+            {
+              "sourceId": "manual-quiroga-548",
+              "pageStart": 97,
+              "pageEnd": 98
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "added": [
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-01",
+        "question": "¿Cómo debo proceder si llego tarde a una tenida?",
+        "answer": "Decorate con los paramentos correspondientes, acercate a la puerta del Templo y realizá los golpes del grado. Esperá en Pasos Perdidos si la respuesta indica que se trabaja en tu grado; si se trabaja en otro, retirate.",
+        "comment": "El Manual de Quiroga recuerda que asistir puntualmente es un deber masónico y que llegar con anticipación permite colaborar en la preparación del Templo.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 3
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 88,
+            "pageEnd": 91
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 130,
+            "pageEnd": 134
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-02",
+        "question": "¿Qué pueden preguntarme durante el retejamiento?",
+        "answer": "Pueden formularte preguntas del Manual del Grado y solicitar los medios de reconocimiento correspondientes al grado de Aprendiz.",
+        "comment": "El retejamiento permite acreditar la pertenencia a la Orden. Quiroga destaca que debe realizarse con discreción y que es importante dominarlo para visitar otros talleres.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 3
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 92
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-03",
+        "question": "¿Cómo ingreso al Templo después de ser retejado?",
+        "answer": "Seguí las indicaciones del Guarda Templo Interno y del Venerable Maestro. Realizá la marcha del grado, saludá al Venerable Maestro y a los Vigilantes según corresponda y ocupá tu plaza en la Columna de Aprendices.",
+        "comment": "El Manual de Quiroga interpreta los saludos al finalizar la marcha como un saludo a los integrantes de las columnas por intermedio de sus autoridades. La disposición del acceso al Templo puede requerir adaptar el recorrido según las indicaciones rituales.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 3
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 123
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-04",
+        "question": "¿Cómo se realiza la cuadratura del Templo?",
+        "answer": "Se circula alrededor del damero con el signo descargado, sin golpear los tacos, iniciando la marcha y cada giro con el pie izquierdo. Se termina entre Columnas, al orden, esperando las indicaciones del Primer Vigilante.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 3
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-05",
+        "question": "¿Cómo debo proceder si me convoca el Venerable Maestro durante la tenida?",
+        "answer": "Ponete de pie y al Orden de Aprendiz, cualquiera sea el momento de la tenida en que te convoque.",
+        "comment": "El signo recuerda la rectitud de la conducta y la seriedad del trabajo masónico, según la interpretación de Quiroga.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 4
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 124,
+            "pageEnd": 126
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-06",
+        "question": "¿Cómo debo sentarme y dónde ocupar mi plaza en la Columna de Aprendices?",
+        "answer": "Mantené una postura recta, sin cruzar brazos ni piernas, mirando a quien tiene la palabra. Los aprendices se ubican por antigüedad, desde Oriente hacia Occidente; el recién iniciado ocupa excepcionalmente la cabecera de la Columna Norte.",
+        "comment": "Quiroga vincula la cabecera de la Columna Norte con la piedra basal situada al noreste de una construcción. La ubicación del recién iniciado recuerda el comienzo de la obra.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 4
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 63
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 93,
+            "pageEnd": 95
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "vademecum-07",
+        "question": "¿Sobre qué temas puede escribir trabajos el Aprendiz?",
+        "answer": "Preferentemente sobre asuntos de su grado, como las herramientas, la iniciación o el Cuadro del Grado. Otros temas de interés para el Taller pueden acordarse con el Segundo Vigilante.",
+        "comment": "Quiroga propone estudiar primero el aspecto material del símbolo, después su significado y finalmente su aplicación personal. El objetivo del trabajo es que la reflexión transforme la propia vida.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 4
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 127,
+            "pageEnd": 129
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "vademecum-08",
+        "question": "¿Qué puede objetar el Segundo Vigilante en un trabajo del Aprendiz?",
+        "answer": "Debe revisar el formato y puede recomendar cambios cuando el contenido no corresponde al grado o requiere mayor profundidad.",
+        "comment": "El Manual de Quiroga destaca que los escritos del Aprendiz deben ser personales, claros y debidamente referenciados; no existe una extensión obligatoria.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 4
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 127,
+            "pageEnd": 129
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "vademecum-09",
+        "question": "¿Cómo se presenta un trabajo del Aprendiz para su lectura en tenida?",
+        "answer": "Primero debe ser visado por el Segundo Vigilante. Luego se deposita en el Saco de las Proposiciones. El Venerable Maestro puede convocar al autor a la mesa del Orador para leerlo.",
+        "comment": "Quiroga explica que los trabajos que no llegan a leerse pueden quedar bajo mallete para una próxima tenida.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 5
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 99
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "vademecum-10",
+        "question": "¿Cómo se lee un trabajo en tenida?",
+        "answer": "En la mesa del Orador, de pie y al orden, se lee el encabezado y el título. Después se descarga el signo y se lee sentado. Al terminar, se vuelve a estar de pie y al orden, se anuncia el final y se siguen las indicaciones del Venerable Maestro. Tras los aportes, el Maestro de Ceremonias acompaña al Aprendiz a su columna.",
+        "comment": "El Vademécum indica que el autor no vuelve a tomar la palabra durante los comentarios. Quiroga señala que los aportes no son una discusión con el autor; describe además que en su taller se escuchan de pie y al orden. Para la postura concreta durante ese momento, seguí el Ritual y las indicaciones del Taller.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 5
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 127,
+            "pageEnd": 129
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-13",
+        "question": "¿Qué puedo comunicar en Bien General de la Orden y del Taller en particular?",
+        "answer": "Asuntos de interés para la Orden o el Taller, previa concesión de la palabra por el Segundo Vigilante.",
+        "comment": "El Manual de Quiroga distingue este momento, destinado a novedades y cuestiones administrativas de la Logia o la Gran Logia, de los Trabajos en Familia, donde pueden compartirse asuntos personales.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 6
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 97
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 100
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-14",
+        "question": "¿A quién y cómo debo avisar si no puedo asistir a una tenida?",
+        "answer": "Avisá con anticipación al Segundo Vigilante, explicando el motivo de la ausencia. El Vademécum también menciona la posibilidad de comunicarlo al Hospitalario. Si te piden disculpar a otro hermano, hacelo cuando se conceda la palabra y cubrí el Saco de Beneficencia por él.",
+        "comment": "Quiroga considera que avisar es una muestra de respeto hacia los hermanos y explica que cubrir el Saco por el ausente significa realizar el óbolo en su nombre.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 6,
+            "pageEnd": 9
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 96
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 100,
+            "pageEnd": 101
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-15",
+        "question": "¿Qué significa circular con ceremonia?",
+        "answer": "Circular respetando el orden jerárquico de los oficiales establecido por el Ritual, cuando así lo indique el Venerable Maestro. Los aprendices no circulan con ceremonia los Sacos de las Proposiciones ni de la Beneficencia.",
+        "comment": "Quiroga ejemplifica que el Saco de la Viuda, cuando circula con ceremonia, comienza por el Venerable Maestro y continúa por la oficialidad.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 7
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 100,
+            "pageEnd": 101
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-tenidas",
+      "card": {
+        "id": "vademecum-16",
+        "question": "¿Qué significa circular con ceremonia abreviada?",
+        "answer": "Seguir el recorrido de los viajes de iniciación: Primer Vigilante, Aprendices, Secretario, Venerable Maestro, Orador, Experto, Tesorero, Segundo Vigilante, Maestros y Compañeros, y Guarda Templo. Algunas logias lo llaman circulación sin ceremonia.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 7
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "quiroga-aprendiz",
+      "card": {
+        "id": "vademecum-17",
+        "question": "¿Es conveniente llevar el Manual del Grado a las tenidas?",
+        "answer": "Sí. Seguir el Ritual durante la tenida ayuda a aprenderlo y a prepararse para desempeñar un cargo accidental si se solicita.",
+        "comment": "Quiroga recomienda acompañar el ritual con atención consciente y conocer las funciones de los oficiales; no se trata solo de leer el texto mecánicamente.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 7
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 81,
+            "pageEnd": 87
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 88,
+            "pageEnd": 91
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-18",
+        "question": "¿A quién recurro si tengo una duda que no está en el Ritual o en el Vademécum?",
+        "answer": "En primer lugar, al Segundo Vigilante o a un Maestro del Cuadro. El Vademécum también contempla consultar al equipo de Docencia Masónica.",
+        "comment": "El Manual de Quiroga reconoce el derecho del Aprendiz a recibir la instrucción correspondiente a su grado.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 7
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 130,
+            "pageEnd": 134
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-19",
+        "question": "¿Cómo conozco el calendario de tenidas de mi Logia?",
+        "answer": "El Segundo Vigilante debe informarte los días, el Templo habitual y las actividades complementarias, como los ágapes. También podés consultar a otros miembros del Taller.",
+        "comment": "Quiroga recomienda conocer el calendario regular de las tenidas para poder organizar la asistencia.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 8
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 88,
+            "pageEnd": 91
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-20",
+        "question": "¿A qué hora y dónde debo presentarme el día de la tenida?",
+        "answer": "Consultá al Segundo Vigilante el horario y el lugar establecidos por la Logia. Los hermanos se reúnen previamente en Pasos Perdidos para ingresar al Templo.",
+        "comment": "Llegar con anticipación permite que los aprendices colaboren con la preparación del Templo y aprendan sobre la ubicación y significado de sus elementos.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 8
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 88,
+            "pageEnd": 91
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-21",
+        "question": "¿Cómo debe vestirse un Aprendiz para asistir a tenida?",
+        "answer": "Con traje negro, camisa blanca, corbata oscura y zapatos, llevando siempre el mandil y la medalla de su Logia.",
+        "comment": "El Manual de Quiroga especifica zapatos y corbata negros. Explica que el mandil representa el trabajo masónico y que el Aprendiz lo utiliza con la baveta levantada.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 8
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 59,
+            "pageEnd": 60
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 88,
+            "pageEnd": 91
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-22",
+        "question": "¿Con qué oficial debe mantener contacto habitual el Aprendiz?",
+        "answer": "Con el Segundo Vigilante, responsable de su instrucción. A él debe acercarle los trabajos, dudas, consultas y propuestas.",
+        "comment": "Quiroga explica que ambos Vigilantes colaboran en la dirección del Taller y que el Segundo tiene a su cargo la instrucción de los aprendices.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 8
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 81,
+            "pageEnd": 87
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-24",
+        "question": "¿Cómo y a quién debo abonar la cápita mensual?",
+        "answer": "El Aprendiz debe ponerse en contacto con el Tesorero de su Logia y abonar la cápita correspondiente. Mantenerse al día es responsabilidad de cada hermano.",
+        "comment": "Quiroga explica que las cápitas sostienen económicamente al Taller y a la Orden, y que el Tesorero administra esos fondos y atiende las obligaciones autorizadas.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 9
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 81,
+            "pageEnd": 87
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 130,
+            "pageEnd": 134
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-25",
+        "question": "¿Es obligatoria la participación en el ágape posterior a la tenida?",
+        "answer": "El Vademécum destaca que es muy importante participar porque el ágape continúa la vida fraterna de la tenida, aunque no establece expresamente una obligación general de asistencia.",
+        "comment": "Quiroga señala que la finalidad del ágape es consolidar la fraternidad y los vínculos entre los hermanos, más allá de compartir una comida.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 9
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 102,
+            "pageEnd": 106
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-26",
+        "question": "¿Qué normativa debe conocer inicialmente el Aprendiz?",
+        "answer": "Los Reglamentos Generales de la Orden, especialmente los deberes y derechos de los afiliados y las logias, y el artículo 201, según la recomendación del Vademécum de 2015.",
+        "comment": "Quiroga también recomienda estudiar los derechos y deberes del primer grado y explica que instruirse y respetar las normas son obligaciones del masón. Consultá la edición vigente de los Reglamentos para comprobar la numeración actual.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 9
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 130,
+            "pageEnd": 134
+          }
+        ]
+      }
+    },
+    {
+      "collectionId": "vida-del-taller",
+      "card": {
+        "id": "vademecum-27",
+        "question": "¿Qué debe tener en cuenta un Aprendiz al visitar otra Logia?",
+        "answer": "Avisá previamente al Segundo Vigilante, llevá mandil y medalla, presentate indicando tu grado y Logia y solicitá participar. Si llegás tarde, seguí las indicaciones del Guarda Templo. Al finalizar, corresponde transmitir los saludos de tu Taller según las pautas del grado y la delegación.",
+        "comment": "Quiroga indica que los aprendices de su Taller deben ir acompañados por al menos un Maestro y que, durante el saludo de la comitiva, los hermanos se ponen de pie y al orden. Confirmá con tu Vigilante las condiciones aplicables a tu Taller.",
+        "references": [
+          {
+            "sourceId": "vademecum-2015",
+            "pageStart": 9,
+            "pageEnd": 10
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 92
+          },
+          {
+            "sourceId": "manual-quiroga-548",
+            "pageStart": 97,
+            "pageEnd": 98
+          }
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "quiroga-tenidas-08",
+      "question": "¿Puede el Aprendiz opinar sobre el trabajo leído por un hermano?",
+      "answer": "Sí, cuando el Segundo Vigilante conceda la palabra a su Columna. Puede aportar una reflexión breve y pertinente, dirigida al Venerable Maestro, sin juzgar al autor ni convertir el aporte en debate.",
+      "comment": "Si el trabajo no suscitó un aporte, es preferible guardar silencio. Si se desea desarrollar una posición diferente, el Vademécum recomienda escribir otro trabajo. Quiroga explica que las intervenciones enriquecen la construcción colectiva y que las prácticas pueden variar según el rito y los usos del Taller.",
+      "references": [
+        {
+          "sourceId": "manual-quiroga-548",
+          "pageStart": 68,
+          "pageEnd": 70
+        },
+        {
+          "sourceId": "vademecum-2015",
+          "pageStart": 5,
+          "pageEnd": 6
+        }
+      ]
+    },
+    {
+      "id": "quiroga-tenidas-04",
+      "question": "¿Qué significa pedir las herramientas y cómo debe hacerlo el Aprendiz?",
+      "answer": "Significa solicitar la palabra para trabajar masónicamente. Cuando el Segundo Vigilante ofrece la palabra a la Columna, se llama su atención en silencio mediante el gesto indicado en el Vademécum. Al recibirla, el Aprendiz se pone de pie, al orden, se dirige al Venerable Maestro y realiza su aporte.",
+      "comment": "El Vademécum describe el gesto de golpear la parte externa de la mano izquierda contra la palma derecha, y las fórmulas de apertura y cierre. Quiroga recuerda que cuando se declara el silencio en la Columna ya no se puede pedir la palabra.",
+      "references": [
+        {
+          "sourceId": "manual-quiroga-548",
+          "pageStart": 68,
+          "pageEnd": 70
+        },
+        {
+          "sourceId": "vademecum-2015",
+          "pageStart": 6
+        }
+      ]
+    }
+  ]
+}
