@@ -1335,6 +1335,10 @@
               {
                 "sourceId": "terrones-leon-33",
                 "section": "Tema 29"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 149
               }
             ]
           },
@@ -1568,6 +1572,11 @@
               {
                 "sourceId": "terrones-leon-33",
                 "section": "Tema 11"
+              },
+              {
+                "sourceId": "manual-quiroga-548",
+                "pageStart": 138,
+                "pageEnd": 140
               }
             ]
           },
@@ -1674,7 +1683,7 @@
             "id": "terrones-03-03",
             "question": "¿Por qué la bóveda celeste cubre el Templo?",
             "answer": "Porque la Logia es una imagen del universo y manifiesta así la grandiosidad del Gran Arquitecto del Universo.",
-            "comment": "La bóveda evoca la dimensión inabarcable del cosmos. Su profundidad, extensión y altura se interpretan simbólicamente, no como medidas físicas.",
+            "comment": "La bóveda evoca la dimensión inabarcable del cosmos. Su profundidad, extensión y altura se interpretan simbólicamente, no como medidas físicas. En la descripción simbólica del Templo, la profundidad alcanza el centro de la Tierra y la altura se proyecta hacia el infinito.",
             "references": [
               {
                 "sourceId": "catecismo-allende-469",
@@ -1846,7 +1855,7 @@
             "id": "vademecum-22",
             "question": "¿Quién os ha instruido para darme estas contestaciones?",
             "answer": "El Ritual, el Libro del Aprendiz y las lecciones de mi Segundo Vigilante.",
-            "comment": "El Segundo Vigilante es responsable de la instrucción; el Aprendiz puede recurrir también a los Maestros del Cuadro y debe estudiar activamente.",
+            "comment": "El Segundo Vigilante es responsable de la instrucción; el Aprendiz puede recurrir también a los Maestros del Cuadro y debe estudiar activamente. Recibir instrucción del grado es un derecho del Aprendiz y una responsabilidad de los Maestros.",
             "references": [
               {
                 "sourceId": "catecismo-allende-469",
