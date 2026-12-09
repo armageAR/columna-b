@@ -67,12 +67,15 @@ async function publishImport(file){
  let library=checked({schemaVersion:1,sources,collections});
  if(patch.library){
   const target=checked(patch.library);
+  if(file==='review-2026-12-08.json'&&library.sources.some(s=>s.id==='catecismo-allende-469')){console.log(file+': revisión superada por catecismo; sin cambios');return;}
   if(JSON.stringify(library)===JSON.stringify(target)|| (target.collections.every(tc=>tc.questions.every(tq=>library.collections.some(lc=>lc.questions.some(lq=>lq.id===tq.id))))&&patch.removed.every(x=>!library.collections.some(lc=>lc.questions.some(lq=>lq.id===x.from))))){console.log(file+': revisión ya publicada; sin cambios');return;}
+  if(patch.expectedVersion&&index.version!==patch.expectedVersion)throw Error('Versión de origen cambió: '+index.version+'; revisión detenida');
   if(library.collections.reduce((n,c)=>n+c.questions.length,0)!==patch.expectedCount||JSON.stringify(library.sources.map(s=>s.id))!==JSON.stringify(patch.expectedSourceIds))throw Error('Biblioteca de origen no coincide; revisión detenida');
   const oldIds=new Set(library.collections.flatMap(c=>c.questions.map(q=>q.id)));
   const newIds=new Set(target.collections.flatMap(c=>c.questions.map(q=>q.id)));
   const removed=new Set(patch.removed.map(x=>x.from));
-  if([...oldIds].some(id=>!newIds.has(id)&&!removed.has(id))||[...newIds].some(id=>!oldIds.has(id))||patch.removed.some(x=>!oldIds.has(x.from)||newIds.has(x.from)||!newIds.has(x.into)))throw Error('Identificadores no coinciden con revisión');
+  const added=new Set(patch.addedIds||[]);
+  if([...oldIds].some(id=>!newIds.has(id)&&!removed.has(id))||[...newIds].some(id=>!oldIds.has(id)&&!added.has(id))||[...added].some(id=>oldIds.has(id)||!newIds.has(id))||patch.removed.some(x=>!oldIds.has(x.from)||newIds.has(x.from)||!newIds.has(x.into)))throw Error('Identificadores no coinciden con revisión');
   const refs=new Set(target.collections.flatMap(c=>c.questions.flatMap(q=>q.references.map(r=>JSON.stringify(r)))));
   if(library.collections.some(c=>c.questions.some(q=>q.references.some(r=>!refs.has(JSON.stringify(r))))))throw Error('La revisión pierde referencias');
   library=target;
@@ -92,7 +95,7 @@ async function publishImport(file){
  for(const update of patch.updates){const q=questions.get(update.id);if(!q)throw Error('Pregunta a actualizar inexistente');const {appendComment,appendReferences,...replacement}=update;Object.assign(q,replacement);if(appendComment)q.comment=[q.comment,appendComment].filter(Boolean).join('\n\n');if(appendReferences)q.references.push(...appendReferences);}
  checked(library);
  }
- const count=library.collections.reduce((n,c)=>n+c.questions.length,0);if(count!==(patch.library?patch.expectedCount-patch.removed.length:patch.total||66))throw Error('Total inesperado: '+count);
+ const count=library.collections.reduce((n,c)=>n+c.questions.length,0);if(count!==(patch.library?patch.expectedCount-patch.removed.length+(patch.addedIds?.length||0):patch.total||66))throw Error('Total inesperado: '+count);
  const version=sha(JSON.stringify(library)).slice(0,24);
  const nextPrefix='published/versions/'+version+'/';
  const nextSources=nextPrefix+'sources.json';
@@ -149,4 +152,4 @@ createServer(async (req,res)=>{
  if(path==='/api/health'||path==='/health'){await refresh();return res.end(JSON.stringify({status:'ok',contentSource:source}));}
  if(path!=='/api/library'&&path!=='/library'){console.warn('Ruta API no encontrada: '+path);res.writeHead(404);return res.end(JSON.stringify({error:'No encontrado'}));}
  res.end(JSON.stringify(await refresh()));
-}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');await publishImport('import-columnas-dignidades.json');await publishImport('review-2026-12-08.json');await publishImport('import-marcha-aprendiz.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
+}).listen(port,()=>{console.log('API en puerto '+port);(async()=>{try{await seed();await publishImport('import-vademecum-2015.json');await publishImport('import-terrones-33.json');await publishImport('import-pequenas-luces.json');await publishImport('import-columnas-dignidades.json');await publishImport('review-2026-12-08.json');await publishImport('import-marcha-aprendiz.json');await publishImport('review-catecismo-2026-12-09.json');}catch(e){console.error('R2 migración: '+e.message);}lastRefresh=0;await refresh();})()});
